@@ -4,8 +4,19 @@ An end-to-end data engineering and business intelligence system that simulates, 
 
 This project covers the full data lifecycle: programmatically generating realistic transactional data, loading it into a normalized MySQL relational database via a custom Python ETL pipeline, executing complex SQL analytics, and visualizing aggregated metrics inside a multi-page Power BI dashboard.
 
+
 ---
 
+## Data Source and Integration
+
+The foundational data for this system originated from four separate, flat datasets obtained from Kaggle. Because the raw files were disconnected, lacked relationships, and contained operational data gaps, a data integration and normalization process was conducted.
+
+Using Python (pandas) and SQL:
+- The flat datasets were mapped, cleaned, and normalized to create a structured 10-table relational schema.
+- Custom integration scripts resolved foreign key discrepancies and resolved key overlaps between restaurants, customers, and orders.
+
+
+---
 ## System Architecture
 
 The pipeline consists of four major phases:
@@ -19,7 +30,6 @@ The pipeline consists of four major phases:
 
 ## Dashboard Walkthrough
 
-Replace the placeholder below with your animated walkthrough GIF or dashboard screenshot once generated.
 
 ![Dashboard Walkthrough](screenshots/dashboard_walkthrough.gif)
 
