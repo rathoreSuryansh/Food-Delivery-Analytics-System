@@ -1,0 +1,1001 @@
+restaurant_id,name,cuisine_type,city_id,rating,is_active,joined_date
+1,"Sarraf, Minhas and Wali Restaurant",Desserts,34,3.0,True,2024-03-30
+2,Chatterjee-Murthy Restaurant,Chinese,33,3.2,True,2025-04-10
+3,"Rout, Taneja and Bhakta Restaurant",South Indian,1,2.8,False,2022-08-23
+4,Sangha-Mohanty Restaurant,Healthy Food,38,2.7,True,2022-07-31
+5,Pathak and Sons Restaurant,Desserts,17,4.6,True,2025-10-01
+6,Uppal LLC Restaurant,Italian,29,2.5,True,2023-11-19
+7,Sidhu and Sons Restaurant,Chinese,19,4.7,False,2024-06-29
+8,"Rajan, Konda and Ahuja Restaurant",Desserts,30,2.9,True,2025-08-14
+9,Ratta LLC Restaurant,Italian,12,4.7,True,2025-10-29
+10,Gandhi-Johal Restaurant,South Indian,19,3.7,True,2025-11-28
+11,"Bansal, Hegde and Murthy Restaurant",Healthy Food,22,3.3,False,2025-05-20
+12,Bajaj-Datta Restaurant,Chinese,18,3.6,True,2024-07-18
+13,"Ram, Wable and Sankar Restaurant",Italian,31,3.3,True,2024-12-13
+14,Sarin Ltd Restaurant,Chinese,36,3.3,True,2025-11-22
+15,Kashyap-Thakkar Restaurant,South Indian,2,4.9,True,2023-08-26
+16,Thaman Ltd Restaurant,Healthy Food,6,4.6,True,2024-10-13
+17,"Sandhu, Prakash and Sangha Restaurant",Healthy Food,16,3.9,True,2026-05-01
+18,"Khalsa, Sen and Borra Restaurant",Italian,49,4.9,True,2025-08-11
+19,"Mutti, Nagi and Dugar Restaurant",Beverages,26,4.4,True,2023-06-24
+20,Mitter-Bansal Restaurant,Chinese,26,4.8,True,2022-09-07
+21,Dhawan Inc Restaurant,North Indian,14,2.8,True,2024-05-20
+22,Nadkarni Inc Restaurant,Healthy Food,45,4.6,True,2024-02-04
+23,Wable-Bawa Restaurant,Italian,3,4.7,True,2023-08-05
+24,"Nadig, Kumer and Mahajan Restaurant",North Indian,18,3.7,True,2022-07-05
+25,"Basu, More and Kulkarni Restaurant",Beverages,9,2.8,True,2023-11-20
+26,Pal-Barman Restaurant,Chinese,28,3.2,True,2023-11-18
+27,Sule-Agate Restaurant,Chinese,43,4.6,False,2024-09-16
+28,Puri-Handa Restaurant,Beverages,12,4.8,True,2024-03-19
+29,"Batta, Balakrishnan and Saraf Restaurant",Healthy Food,34,4.8,True,2024-02-23
+30,Chawla-Dara Restaurant,Fast Food,35,4.8,False,2024-12-07
+31,"Shan, Badami and Tailor Restaurant",Chinese,16,4.1,True,2025-03-20
+32,Bassi Inc Restaurant,Healthy Food,49,4.6,True,2025-09-20
+33,"Bava, Mand and Talwar Restaurant",Italian,41,3.9,True,2026-04-28
+34,Sur LLC Restaurant,Healthy Food,13,3.8,True,2024-09-08
+35,Balasubramanian and Sons Restaurant,South Indian,45,3.7,True,2024-05-20
+36,Dey LLC Restaurant,Italian,7,3.9,False,2025-08-03
+37,Virk-Bal Restaurant,Fast Food,31,3.8,True,2025-10-12
+38,Panchal-Bhatnagar Restaurant,North Indian,46,4.3,True,2022-07-19
+39,Joshi PLC Restaurant,Healthy Food,15,4.3,True,2026-03-19
+40,"Comar, Thakur and Chaudry Restaurant",Fast Food,47,5.0,True,2026-03-04
+41,"Vasa, Bedi and Chhabra Restaurant",Beverages,21,4.7,True,2026-04-28
+42,Banik Inc Restaurant,South Indian,12,4.8,True,2024-10-26
+43,Sibal-Bose Restaurant,Healthy Food,33,3.0,True,2022-08-29
+44,Bal-Kumar Restaurant,Healthy Food,4,4.0,True,2024-03-11
+45,Saraf-Palla Restaurant,South Indian,16,2.7,True,2023-09-20
+46,Vig-Shenoy Restaurant,North Indian,27,3.7,True,2025-12-11
+47,Naik Ltd Restaurant,South Indian,40,4.0,False,2024-11-02
+48,Trivedi-Nanda Restaurant,Fast Food,11,3.0,False,2026-03-30
+49,Kar Group Restaurant,South Indian,2,4.3,False,2023-11-23
+50,Rajan Inc Restaurant,North Indian,28,5.0,True,2023-03-05
+51,"Thakur, Parsa and Khatri Restaurant",South Indian,3,3.9,True,2025-03-22
+52,Ben-Shankar Restaurant,Fast Food,20,3.0,True,2023-05-29
+53,Sharaf-Raj Restaurant,South Indian,12,4.7,True,2023-06-28
+54,"Patla, Suresh and Badal Restaurant",Beverages,3,4.8,True,2026-01-06
+55,"Balakrishnan, Kumer and Bedi Restaurant",Italian,47,3.0,True,2022-09-28
+56,"Bansal, Tiwari and Maharaj Restaurant",Desserts,50,4.4,True,2023-06-05
+57,Kapur LLC Restaurant,South Indian,10,3.9,True,2022-11-13
+58,Agate-Kar Restaurant,Healthy Food,36,4.1,False,2025-07-27
+59,Balay-Nanda Restaurant,Beverages,20,4.3,True,2024-05-13
+60,Handa-Morar Restaurant,Italian,4,4.7,True,2025-06-09
+61,Chand LLC Restaurant,Chinese,20,4.1,False,2024-12-02
+62,Deo Inc Restaurant,North Indian,1,4.6,True,2023-03-30
+63,Guha-Barad Restaurant,Fast Food,8,3.5,True,2022-09-11
+64,Dash and Sons Restaurant,Healthy Food,11,2.8,True,2024-02-20
+65,Patel-Chahal Restaurant,South Indian,5,4.1,True,2024-10-23
+66,Raj PLC Restaurant,North Indian,36,2.9,True,2023-07-26
+67,Bhat LLC Restaurant,Italian,23,4.1,True,2025-01-25
+68,Mukhopadhyay-Kalla Restaurant,South Indian,4,2.8,True,2024-12-17
+69,Bassi LLC Restaurant,Beverages,12,3.5,True,2026-01-25
+70,"Kala, Gokhale and Saran Restaurant",Italian,23,3.6,True,2023-06-07
+71,Chaudhari and Sons Restaurant,Desserts,35,3.5,True,2023-05-23
+72,Natt Ltd Restaurant,Chinese,26,2.8,True,2023-10-13
+73,Minhas Ltd Restaurant,North Indian,45,3.1,True,2023-03-28
+74,Rama Inc Restaurant,Healthy Food,45,3.8,False,2024-07-26
+75,"Malhotra, Vasa and Mukhopadhyay Restaurant",Beverages,36,4.2,True,2024-03-08
+76,Tiwari LLC Restaurant,Healthy Food,18,3.1,True,2024-02-24
+77,Jain Inc Restaurant,North Indian,8,5.0,True,2025-04-08
+78,Bhardwaj Ltd Restaurant,Desserts,4,4.8,True,2023-09-04
+79,"Tata, Ahluwalia and Bali Restaurant",Desserts,47,4.2,True,2022-12-12
+80,Suresh Ltd Restaurant,Desserts,23,4.4,True,2024-08-05
+81,Sandal-Chahal Restaurant,Fast Food,10,2.7,True,2024-06-14
+82,"Radhakrishnan, Hegde and Kulkarni Restaurant",Italian,21,4.7,True,2023-02-25
+83,Grover PLC Restaurant,Desserts,24,3.3,True,2025-09-08
+84,Bhasin Inc Restaurant,Healthy Food,16,3.6,True,2024-07-02
+85,"Jhaveri, Dave and Viswanathan Restaurant",Healthy Food,17,4.8,True,2023-07-23
+86,"Guha, Bhatt and Samra Restaurant",Desserts,40,4.7,True,2022-10-01
+87,Mann-Sagar Restaurant,Beverages,32,4.0,True,2024-09-24
+88,Dara-Tata Restaurant,Chinese,9,4.4,True,2022-07-05
+89,Cheema-Kala Restaurant,Italian,50,4.9,False,2026-01-29
+90,"Badal, Gill and Ramaswamy Restaurant",Chinese,2,3.0,True,2024-08-24
+91,"Basak, Bhakta and Buch Restaurant",North Indian,19,4.1,True,2026-03-03
+92,Pillay Inc Restaurant,Beverages,40,3.1,False,2026-05-01
+93,Padmanabhan-Rege Restaurant,South Indian,12,4.7,True,2023-05-26
+94,Konda-Shenoy Restaurant,South Indian,37,2.7,True,2025-05-13
+95,Jhaveri LLC Restaurant,Chinese,50,4.3,True,2022-06-10
+96,Sodhi-Kurian Restaurant,Chinese,28,4.5,False,2023-03-16
+97,"Reddy, Vasa and Biswas Restaurant",Healthy Food,24,3.8,True,2022-11-06
+98,Vaidya LLC Restaurant,North Indian,40,4.5,True,2026-05-10
+99,Dutta-Sawhney Restaurant,Italian,27,3.3,True,2026-02-28
+100,Batta-Iyengar Restaurant,South Indian,20,3.1,True,2025-02-16
+101,Lala-Chakrabarti Restaurant,Desserts,5,3.8,True,2024-02-19
+102,"Kala, Minhas and Chowdhury Restaurant",Italian,50,4.2,True,2024-01-15
+103,Sangha Inc Restaurant,Fast Food,7,3.2,True,2025-05-24
+104,"Iyer, Setty and Dhar Restaurant",Fast Food,17,3.0,True,2023-11-19
+105,"Raghavan, Rattan and Raman Restaurant",Fast Food,49,3.0,True,2025-04-16
+106,"Kibe, Dyal and Saraf Restaurant",North Indian,48,4.9,True,2024-06-08
+107,Peri-Narain Restaurant,Italian,37,3.1,True,2022-11-09
+108,Keer-Khatri Restaurant,Fast Food,25,5.0,True,2022-07-10
+109,Yogi Ltd Restaurant,North Indian,17,3.0,False,2022-08-16
+110,Seshadri PLC Restaurant,Beverages,10,4.1,True,2022-07-23
+111,"Vala, Bandi and Parekh Restaurant",Healthy Food,1,4.4,True,2023-11-18
+112,Patil-Kala Restaurant,Italian,33,3.7,False,2023-01-26
+113,"Sha, Krishnamurthy and Chadha Restaurant",Beverages,19,3.5,True,2025-06-13
+114,Ramakrishnan-Krishnamurthy Restaurant,Fast Food,8,3.1,False,2024-10-12
+115,Nayar Inc Restaurant,Fast Food,21,3.7,True,2022-12-31
+116,Thaman-Bajwa Restaurant,Fast Food,6,3.7,True,2026-03-08
+117,Bhardwaj Group Restaurant,Italian,29,4.8,True,2023-03-17
+118,Savant LLC Restaurant,Chinese,29,4.5,True,2025-04-21
+119,"Chaudhry, Mohanty and Desai Restaurant",Italian,15,2.8,True,2023-01-01
+120,"Nazareth, Lad and Mangal Restaurant",Fast Food,37,4.2,True,2022-07-10
+121,"Pingle, Rau and Bhandari Restaurant",Italian,36,4.5,True,2023-09-10
+122,Kulkarni-Gole Restaurant,Desserts,28,4.5,True,2026-01-26
+123,"Seth, Gupta and Saxena Restaurant",Fast Food,40,2.9,True,2026-04-25
+124,"Madan, Bhatnagar and Roy Restaurant",Fast Food,21,4.3,True,2022-10-06
+125,"Sridhar, Mitra and Nagar Restaurant",Desserts,21,3.5,True,2025-12-06
+126,"Sarna, Raman and Sarraf Restaurant",Beverages,43,3.0,True,2024-05-27
+127,"Bawa, Wadhwa and Kapur Restaurant",Fast Food,47,3.8,True,2025-08-19
+128,"Badal, Sanghvi and Chakrabarti Restaurant",Healthy Food,50,4.9,True,2024-12-01
+129,Dyal-Sharma Restaurant,Healthy Food,26,2.6,True,2025-01-09
+130,Pingle PLC Restaurant,South Indian,4,4.7,False,2023-09-14
+131,"Dixit, Raj and Kumar Restaurant",North Indian,13,3.6,False,2025-01-20
+132,Bawa-Mammen Restaurant,North Indian,30,3.2,True,2022-05-20
+133,Dass-Chaudry Restaurant,Beverages,29,4.7,True,2024-04-05
+134,"Chandran, Gera and Pradhan Restaurant",South Indian,30,4.9,True,2024-05-06
+135,"Toor, Krishnan and Dara Restaurant",Italian,38,4.9,True,2025-02-02
+136,Saxena-Bhatt Restaurant,South Indian,26,3.9,True,2024-10-22
+137,Sant-Om Restaurant,North Indian,15,4.1,True,2023-04-22
+138,Choudhary Inc Restaurant,South Indian,13,4.7,True,2023-09-02
+139,Srinivasan-Devi Restaurant,North Indian,10,3.7,True,2023-02-18
+140,Shanker Ltd Restaurant,Healthy Food,44,4.7,True,2023-07-29
+141,Loyal PLC Restaurant,Healthy Food,32,4.4,False,2025-01-09
+142,"Lall, Pandey and Gour Restaurant",North Indian,8,3.9,True,2022-11-07
+143,"Ghose, Chakraborty and Joshi Restaurant",Chinese,37,3.2,True,2023-01-18
+144,Dhar-Gera Restaurant,Beverages,9,4.7,True,2024-07-14
+145,Sodhi Group Restaurant,Italian,37,2.9,True,2023-03-10
+146,"Virk, Peri and Srivastava Restaurant",Desserts,18,3.8,True,2025-06-21
+147,Bhat Ltd Restaurant,Italian,25,3.3,False,2022-07-19
+148,Gour-Mani Restaurant,Healthy Food,32,3.8,True,2022-08-01
+149,Venkatesh Group Restaurant,North Indian,31,2.6,True,2023-06-30
+150,Shere-Sidhu Restaurant,Italian,21,4.5,True,2026-05-13
+151,"Guha, Nagar and Butala Restaurant",Healthy Food,28,3.6,True,2023-03-13
+152,Acharya Inc Restaurant,Beverages,29,3.9,True,2022-10-29
+153,"Rai, Chopra and Mohanty Restaurant",Desserts,11,4.7,True,2025-04-24
+154,"Lad, Manne and Bahl Restaurant",Italian,5,2.8,True,2023-12-21
+155,"Kumer, Chaudhuri and Mandal Restaurant",Italian,36,3.7,True,2025-07-14
+156,"Bali, Magar and Chandran Restaurant",Beverages,18,4.5,True,2025-07-12
+157,Chand-Krish Restaurant,Healthy Food,8,4.1,False,2022-09-05
+158,Palla-Hayer Restaurant,South Indian,10,3.4,True,2025-03-19
+159,Mohanty-Sarna Restaurant,Healthy Food,48,3.3,True,2023-08-22
+160,"Shukla, Rajan and Venkatesh Restaurant",Italian,29,4.5,True,2025-05-08
+161,"Munshi, Dhawan and Bansal Restaurant",Desserts,47,2.8,True,2025-03-10
+162,"Tella, Raghavan and Chokshi Restaurant",Chinese,2,2.6,True,2026-02-20
+163,Arya PLC Restaurant,Beverages,13,3.7,True,2023-06-08
+164,Ranganathan-Bhatti Restaurant,Italian,38,2.9,True,2026-02-12
+165,"Barad, Agate and Wason Restaurant",Italian,32,2.8,True,2024-03-31
+166,"Seth, Konda and Chawla Restaurant",Beverages,24,3.3,True,2025-04-13
+167,Hari LLC Restaurant,Healthy Food,35,3.0,True,2026-03-07
+168,"Tripathi, Aurora and Pillai Restaurant",Fast Food,36,3.4,True,2025-02-06
+169,Dhar-Ramesh Restaurant,Beverages,25,2.9,False,2025-12-12
+170,Setty and Sons Restaurant,South Indian,13,4.0,True,2026-04-15
+171,Mani-Bhatnagar Restaurant,Chinese,50,3.1,True,2026-01-29
+172,Arora-Sampath Restaurant,Italian,3,5.0,True,2026-04-20
+173,Chaudhuri Inc Restaurant,Healthy Food,38,4.8,True,2025-03-27
+174,Malhotra-Murthy Restaurant,Healthy Food,25,3.0,True,2023-12-10
+175,Balakrishnan Group Restaurant,South Indian,19,4.5,True,2023-08-20
+176,"Rattan, Tak and Randhawa Restaurant",Healthy Food,3,3.9,True,2024-07-14
+177,"Dash, Mammen and Vasa Restaurant",Italian,37,3.7,True,2023-01-21
+178,Gill-Modi Restaurant,Chinese,40,3.7,False,2022-07-25
+179,"Pal, Sabharwal and Bose Restaurant",Desserts,33,4.3,True,2024-06-21
+180,"Dara, Jani and Mitra Restaurant",Desserts,33,2.6,False,2024-01-25
+181,"Kala, Ahluwalia and Dugar Restaurant",Desserts,11,4.9,True,2023-02-22
+182,"Baria, Mohanty and Narasimhan Restaurant",Fast Food,29,4.6,True,2023-08-30
+183,Joshi Ltd Restaurant,Beverages,39,4.6,True,2025-04-19
+184,"Palla, Halder and Krishnan Restaurant",Healthy Food,3,4.8,True,2026-03-28
+185,"Patla, Wason and Andra Restaurant",Beverages,47,3.3,True,2023-03-07
+186,"Sharaf, Chakraborty and Dada Restaurant",South Indian,8,3.6,True,2023-12-10
+187,"Varkey, Gade and Chana Restaurant",Healthy Food,18,4.4,True,2022-10-19
+188,Shankar LLC Restaurant,Healthy Food,41,3.2,True,2025-07-03
+189,"Dewan, Sharaf and Gandhi Restaurant",Italian,19,4.1,True,2024-04-02
+190,"Patel, Kar and Merchant Restaurant",North Indian,39,3.7,True,2023-01-15
+191,"Sankaran, Bhavsar and Sankaran Restaurant",South Indian,25,2.6,True,2022-09-02
+192,"Rai, Varghese and Zachariah Restaurant",South Indian,34,4.1,True,2023-02-10
+193,Cheema and Sons Restaurant,South Indian,1,4.0,True,2024-12-29
+194,Buch LLC Restaurant,North Indian,27,4.7,True,2023-07-22
+195,"Sanghvi, Munshi and Loyal Restaurant",Fast Food,5,2.8,True,2026-03-29
+196,"Borde, Nori and Puri Restaurant",Fast Food,15,2.8,True,2022-12-20
+197,Chaudhari-Dass Restaurant,South Indian,10,3.1,True,2024-11-28
+198,Sodhi Inc Restaurant,Fast Food,21,4.2,True,2025-07-20
+199,Behl PLC Restaurant,Beverages,42,4.7,True,2026-03-08
+200,Nadkarni-Balasubramanian Restaurant,Fast Food,22,3.0,False,2024-10-14
+201,"Comar, Prabhakar and Zachariah Restaurant",Chinese,28,3.5,True,2025-09-02
+202,"Sem, Sathe and Saha Restaurant",Italian,11,4.5,True,2024-02-22
+203,Balasubramanian Ltd Restaurant,Italian,44,3.7,False,2025-06-08
+204,Roy LLC Restaurant,South Indian,50,4.0,True,2026-04-09
+205,Nath Ltd Restaurant,South Indian,6,3.6,True,2024-09-03
+206,Handa-Hari Restaurant,Desserts,37,2.6,False,2024-12-07
+207,Manda-Dixit Restaurant,Desserts,7,3.4,True,2024-11-28
+208,"Bajaj, Dugar and Panchal Restaurant",Desserts,43,4.6,True,2024-05-19
+209,Nath-Misra Restaurant,North Indian,49,4.8,True,2023-05-31
+210,Jhaveri-Nayak Restaurant,Chinese,5,5.0,True,2025-04-18
+211,Patel Inc Restaurant,Desserts,33,4.3,True,2023-06-19
+212,Deshpande-Nath Restaurant,Healthy Food,43,4.1,False,2025-04-09
+213,"Cherian, Rai and Ramesh Restaurant",Chinese,47,4.4,False,2024-08-28
+214,Kakar-Purohit Restaurant,South Indian,42,4.0,True,2025-11-18
+215,Toor Ltd Restaurant,Desserts,15,4.1,True,2025-03-09
+216,Chaudhry-Kakar Restaurant,North Indian,18,2.6,True,2025-01-03
+217,"Oommen, Ram and Madan Restaurant",North Indian,9,2.8,False,2022-11-18
+218,Mohanty LLC Restaurant,South Indian,32,3.2,True,2023-01-26
+219,"Krishna, Munshi and Varghese Restaurant",Chinese,31,4.6,True,2022-07-25
+220,Dua-Vyas Restaurant,Beverages,23,3.0,True,2022-08-23
+221,Balay-Bhatia Restaurant,Fast Food,23,4.8,True,2025-05-06
+222,"Sundaram, Karnik and Gara Restaurant",Chinese,10,4.4,True,2025-05-22
+223,Ratta LLC Restaurant,North Indian,25,4.0,True,2023-10-21
+224,"Aggarwal, Padmanabhan and Mahal Restaurant",Desserts,47,2.5,True,2026-01-30
+225,Barad LLC Restaurant,Desserts,43,4.0,True,2025-11-22
+226,Ravi-Gulati Restaurant,South Indian,9,3.1,True,2025-06-21
+227,"Pandya, Hayre and Sundaram Restaurant",Fast Food,5,4.5,False,2024-06-03
+228,Gulati-Ray Restaurant,South Indian,15,3.2,True,2024-04-23
+229,"Wadhwa, Sidhu and Pandit Restaurant",Desserts,31,4.5,True,2025-11-04
+230,Gola Ltd Restaurant,Healthy Food,15,3.3,True,2025-01-06
+231,Divan-Chaudhuri Restaurant,Beverages,28,3.4,True,2024-12-12
+232,Brar PLC Restaurant,Beverages,29,3.5,True,2026-04-02
+233,Dhingra-Bhatti Restaurant,Fast Food,9,2.7,False,2025-12-23
+234,Dutta Inc Restaurant,Fast Food,24,2.9,False,2025-04-01
+235,Sridhar Group Restaurant,North Indian,23,4.8,True,2023-02-05
+236,"Khatri, Raj and Nori Restaurant",North Indian,41,5.0,True,2023-11-06
+237,Kapur Group Restaurant,Desserts,9,2.5,True,2024-01-08
+238,Sridhar LLC Restaurant,Desserts,1,4.5,True,2023-12-16
+239,Ratti-Merchant Restaurant,South Indian,35,4.7,True,2025-03-29
+240,"Mohan, Puri and Behl Restaurant",Chinese,42,4.8,True,2025-05-10
+241,Kara and Sons Restaurant,North Indian,38,3.1,False,2026-04-03
+242,Mistry-Johal Restaurant,Chinese,40,4.4,False,2024-03-27
+243,Mann and Sons Restaurant,South Indian,12,2.9,True,2023-02-21
+244,Sethi LLC Restaurant,Chinese,27,3.4,True,2022-06-12
+245,Viswanathan-Dhawan Restaurant,Desserts,43,2.5,True,2026-01-17
+246,"Sampath, Thaman and Yadav Restaurant",Fast Food,50,3.1,True,2023-06-07
+247,Misra-Singhal Restaurant,Healthy Food,49,3.4,True,2025-01-19
+248,Dhawan-Amble Restaurant,Beverages,5,4.7,True,2026-02-14
+249,Ramakrishnan LLC Restaurant,Fast Food,1,4.4,True,2026-03-17
+250,Kata PLC Restaurant,Beverages,42,3.6,False,2025-01-30
+251,Basak-Sarma Restaurant,Chinese,41,3.1,False,2025-04-26
+252,Setty Inc Restaurant,Healthy Food,43,4.6,True,2024-09-08
+253,"Srinivas, Vaidya and Balakrishnan Restaurant",Chinese,19,3.5,True,2022-09-02
+254,"Badami, Sampath and Din Restaurant",Desserts,28,3.3,False,2025-03-15
+255,"Subramaniam, Edwin and Datta Restaurant",Fast Food,14,3.6,True,2022-12-02
+256,Kari-Bhargava Restaurant,Desserts,1,3.7,True,2025-01-09
+257,"Sabharwal, Bahri and Kale Restaurant",Beverages,31,4.1,True,2025-04-19
+258,"Jhaveri, Bhattacharyya and Modi Restaurant",Fast Food,6,4.0,True,2024-06-18
+259,Krishna-Saxena Restaurant,Healthy Food,34,3.2,False,2023-08-20
+260,Mannan-Deep Restaurant,Beverages,17,4.7,True,2023-09-30
+261,"Kala, Dhawan and Barad Restaurant",South Indian,11,4.3,False,2025-05-24
+262,Kara LLC Restaurant,Fast Food,20,2.7,True,2025-03-11
+263,Kari-Wable Restaurant,North Indian,46,3.1,True,2023-12-04
+264,"Seshadri, Shenoy and Majumdar Restaurant",Fast Food,37,3.9,True,2023-07-13
+265,"Patla, Gaba and Bir Restaurant",Chinese,21,3.3,True,2023-05-11
+266,"Sami, Vora and Krish Restaurant",Healthy Food,43,4.9,False,2022-07-14
+267,"Mahajan, Divan and Sidhu Restaurant",Healthy Food,15,2.8,False,2023-04-03
+268,"Jani, Lata and Kala Restaurant",Healthy Food,15,3.8,True,2023-05-22
+269,Kumer Group Restaurant,Fast Food,31,4.9,True,2025-06-24
+270,Das LLC Restaurant,Desserts,9,3.4,True,2025-03-03
+271,"Bhargava, Kapadia and Sem Restaurant",Italian,42,4.4,True,2023-08-08
+272,"Sant, Goel and Jayaraman Restaurant",South Indian,1,2.5,True,2025-06-27
+273,Murty-Ramakrishnan Restaurant,Beverages,26,4.3,True,2023-11-21
+274,Pall-Vyas Restaurant,Fast Food,36,4.4,True,2024-09-25
+275,Pradhan Inc Restaurant,Desserts,43,3.9,True,2025-03-23
+276,"Dhar, Pandya and Viswanathan Restaurant",Beverages,41,4.2,True,2023-12-04
+277,Sha-Dalal Restaurant,Beverages,21,3.8,True,2022-10-26
+278,"Mallick, Wagle and Sura Restaurant",Healthy Food,4,3.5,True,2026-05-18
+279,Bhatti PLC Restaurant,Chinese,20,4.5,True,2023-03-14
+280,"Joshi, Lata and Chaudry Restaurant",Chinese,36,3.2,True,2026-02-08
+281,Sibal LLC Restaurant,Chinese,24,2.7,True,2023-05-15
+282,Balasubramanian-Bhagat Restaurant,Healthy Food,45,2.7,True,2023-05-09
+283,Merchant Group Restaurant,North Indian,15,3.1,True,2024-03-13
+284,Nanda-Vaidya Restaurant,Desserts,16,2.8,True,2024-06-21
+285,Gour LLC Restaurant,Desserts,6,3.5,True,2022-07-06
+286,"Bhagat, Sawhney and Kapur Restaurant",North Indian,36,2.9,True,2026-05-07
+287,Naidu-Lala Restaurant,South Indian,20,3.5,True,2024-08-08
+288,Khatri-Sawhney Restaurant,Italian,37,2.8,False,2026-04-02
+289,Majumdar-Sant Restaurant,Desserts,27,4.3,True,2025-11-18
+290,Bobal-Sandal Restaurant,Italian,8,2.8,True,2025-01-10
+291,Lala-Deep Restaurant,Beverages,36,4.1,True,2024-03-05
+292,Kibe PLC Restaurant,Fast Food,24,2.7,True,2026-02-27
+293,Mann Inc Restaurant,Healthy Food,18,4.9,True,2023-03-19
+294,Bali-Choudhary Restaurant,Healthy Food,42,4.4,True,2022-06-02
+295,"Pai, Johal and Dugar Restaurant",South Indian,44,3.5,True,2024-01-06
+296,Memon-Gara Restaurant,Beverages,46,4.4,True,2025-06-16
+297,Taneja LLC Restaurant,North Indian,6,4.7,True,2023-09-28
+298,"Grewal, Varkey and Ramaswamy Restaurant",Beverages,47,3.8,False,2025-06-15
+299,Baral Group Restaurant,Italian,42,3.8,True,2023-05-05
+300,"Bhasin, Ahluwalia and Nagarajan Restaurant",Fast Food,27,3.8,True,2024-10-01
+301,Rattan-Sharma Restaurant,Chinese,17,3.8,True,2025-08-26
+302,Mall and Sons Restaurant,Fast Food,13,3.6,True,2024-05-25
+303,Tiwari and Sons Restaurant,South Indian,29,4.6,True,2026-04-05
+304,Thaman PLC Restaurant,Healthy Food,37,3.1,True,2022-05-27
+305,"Kota, D’Alia and Gandhi Restaurant",Chinese,31,4.8,True,2022-07-31
+306,Nath-Bora Restaurant,Italian,8,3.9,True,2023-10-06
+307,Dutta-Kade Restaurant,Chinese,22,3.1,True,2023-03-08
+308,"Kaur, Rama and Nagy Restaurant",Desserts,22,2.7,True,2023-05-29
+309,"Gola, Varughese and Dewan Restaurant",North Indian,40,4.9,True,2025-11-25
+310,"Pillai, Bhatia and Dada Restaurant",Italian,38,4.6,True,2023-12-20
+311,"Narula, Verma and Doshi Restaurant",Chinese,21,4.8,True,2023-04-09
+312,"Raj, Ramesh and Gokhale Restaurant",North Indian,9,4.0,True,2023-01-23
+313,Madan-Bhagat Restaurant,North Indian,44,4.5,True,2025-08-06
+314,Halder-Srinivasan Restaurant,North Indian,30,4.9,True,2024-03-06
+315,Konda Inc Restaurant,Beverages,12,3.7,False,2026-04-12
+316,Borah Group Restaurant,Healthy Food,45,2.5,True,2025-03-31
+317,Mani Inc Restaurant,South Indian,1,2.6,True,2024-07-18
+318,Borde-Kala Restaurant,South Indian,11,4.1,False,2023-01-16
+319,Halder Inc Restaurant,North Indian,14,4.8,True,2023-03-29
+320,"Dalal, Borra and Sagar Restaurant",North Indian,4,3.7,True,2025-01-07
+321,"Hayer, Narang and Magar Restaurant",North Indian,34,4.1,True,2025-11-16
+322,Mitter-Chakrabarti Restaurant,Beverages,47,3.3,True,2026-03-29
+323,Oommen LLC Restaurant,Healthy Food,11,3.1,True,2023-12-01
+324,"Choudhury, Chauhan and Bedi Restaurant",Desserts,32,5.0,True,2026-02-10
+325,Prakash-Dubey Restaurant,Beverages,38,3.0,True,2023-01-07
+326,Rao-Deshmukh Restaurant,Beverages,5,3.0,True,2022-06-25
+327,Wason PLC Restaurant,Italian,40,2.9,True,2024-09-24
+328,Doshi-Randhawa Restaurant,Desserts,32,4.0,True,2024-02-16
+329,Bail-Kaul Restaurant,Healthy Food,14,2.6,True,2025-07-11
+330,Bora LLC Restaurant,Beverages,5,3.5,True,2025-05-13
+331,"Krishnan, Taneja and Dave Restaurant",Healthy Food,48,3.4,True,2023-09-02
+332,Sura Inc Restaurant,North Indian,16,2.7,False,2023-02-09
+333,Sampath LLC Restaurant,South Indian,33,2.8,True,2022-11-27
+334,"Sandal, Kar and Sethi Restaurant",Chinese,26,3.9,True,2023-11-29
+335,"Ghose, Dubey and Dugar Restaurant",Beverages,1,4.2,True,2024-08-30
+336,Rattan-Narang Restaurant,Beverages,3,4.1,True,2023-01-29
+337,Joshi Inc Restaurant,Healthy Food,22,3.6,True,2023-09-15
+338,"Chaudhry, Vyas and Salvi Restaurant",Beverages,7,4.0,True,2024-06-28
+339,"Tailor, Brahmbhatt and Handa Restaurant",Fast Food,2,4.4,True,2022-06-01
+340,Mandal and Sons Restaurant,Chinese,3,3.7,True,2022-11-28
+341,Rama-Joshi Restaurant,Beverages,1,4.5,True,2024-06-22
+342,Ramakrishnan-Dash Restaurant,Fast Food,43,4.2,True,2023-05-15
+343,Agrawal-Zacharia Restaurant,Healthy Food,23,4.5,True,2023-06-16
+344,Chacko-Badal Restaurant,Fast Food,19,4.7,True,2023-06-05
+345,"Andra, Singhal and Acharya Restaurant",Desserts,48,3.5,True,2024-08-08
+346,Ramaswamy-Dugar Restaurant,Healthy Food,40,3.1,True,2024-09-27
+347,Kaur LLC Restaurant,South Indian,41,4.0,True,2023-03-24
+348,Bumb PLC Restaurant,Chinese,20,2.8,False,2025-05-23
+349,Mani LLC Restaurant,Italian,27,3.3,True,2023-06-14
+350,Bahl-Warrior Restaurant,North Indian,25,2.9,True,2026-04-29
+351,Kaur-Bir Restaurant,Beverages,8,4.6,True,2025-06-10
+352,Salvi-Sengupta Restaurant,South Indian,13,4.8,True,2025-05-22
+353,"Edwin, Sahota and Kamdar Restaurant",North Indian,10,4.1,True,2024-03-20
+354,Gulati Inc Restaurant,South Indian,41,3.9,True,2024-10-22
+355,Thaker and Sons Restaurant,Desserts,29,3.0,True,2024-12-29
+356,Sani-Ratta Restaurant,Beverages,30,3.5,True,2023-03-13
+357,Pillai-Taneja Restaurant,South Indian,27,2.8,True,2025-04-19
+358,Hayer Group Restaurant,North Indian,22,4.3,True,2025-11-16
+359,Gandhi-Mangat Restaurant,Italian,46,4.1,True,2025-02-27
+360,"Nair, Radhakrishnan and Swaminathan Restaurant",Chinese,30,3.2,True,2024-08-22
+361,"Parekh, Sibal and Kari Restaurant",Chinese,28,4.1,True,2024-02-01
+362,"Kibe, Shere and Borde Restaurant",North Indian,7,3.1,True,2023-04-12
+363,Shetty-Pradhan Restaurant,Chinese,16,4.2,False,2025-10-28
+364,"Lad, Raman and Misra Restaurant",Healthy Food,17,2.6,True,2024-01-23
+365,"Sastry, Kashyap and Chaudhuri Restaurant",Beverages,7,4.9,True,2024-01-17
+366,"Sehgal, Kadakia and Nath Restaurant",Italian,3,4.7,True,2023-02-18
+367,Arya and Sons Restaurant,Desserts,7,4.7,True,2022-12-14
+368,Grewal-Raval Restaurant,Italian,30,4.5,True,2025-06-05
+369,Doctor-Dugal Restaurant,North Indian,4,3.9,True,2024-03-08
+370,Uppal-Prabhakar Restaurant,Chinese,15,2.5,True,2025-07-26
+371,Keer and Sons Restaurant,Healthy Food,9,4.3,True,2022-10-26
+372,Thaker-Mutti Restaurant,North Indian,40,3.3,True,2023-07-18
+373,Talwar-Vora Restaurant,Healthy Food,6,5.0,True,2025-09-18
+374,"Dayal, Venkataraman and Bali Restaurant",Fast Food,29,4.6,True,2023-03-20
+375,Chhabra and Sons Restaurant,Fast Food,26,2.8,True,2023-03-24
+376,Venkataraman-Chandra Restaurant,Beverages,45,4.6,True,2026-04-28
+377,Sahni Group Restaurant,Chinese,16,3.8,True,2025-02-06
+378,"Vasa, Wason and Issac Restaurant",Italian,27,4.0,True,2025-03-13
+379,"Minhas, Patla and Gulati Restaurant",Italian,24,4.4,True,2022-08-28
+380,"Manda, Ranganathan and Manda Restaurant",South Indian,11,2.5,True,2024-09-25
+381,Handa-Babu Restaurant,Healthy Food,48,3.7,True,2022-12-20
+382,"Saran, Mittal and Wali Restaurant",Chinese,22,3.5,True,2026-02-15
+383,Chadha Group Restaurant,South Indian,50,3.4,True,2022-11-24
+384,Raju LLC Restaurant,Desserts,5,2.5,True,2024-01-26
+385,Kuruvilla Ltd Restaurant,Fast Food,48,5.0,True,2026-03-17
+386,Bhatia and Sons Restaurant,Desserts,4,4.8,True,2025-04-06
+387,"Ben, Gole and Sabharwal Restaurant",Fast Food,17,3.7,True,2022-06-16
+388,Bajaj-Som Restaurant,Fast Food,12,3.3,True,2024-05-20
+389,Dugal Group Restaurant,Fast Food,43,3.3,False,2025-10-02
+390,Patel Inc Restaurant,Chinese,46,2.7,True,2024-08-12
+391,Bora-Kala Restaurant,Beverages,24,3.6,True,2023-08-10
+392,"Halder, Saxena and Saxena Restaurant",Beverages,17,4.5,True,2022-10-18
+393,"Chad, Mani and Patla Restaurant",Italian,27,3.6,True,2024-03-03
+394,"Kunda, Ganesan and Lanka Restaurant",Italian,10,3.5,False,2025-10-21
+395,"Madan, Devi and Jhaveri Restaurant",Beverages,8,3.4,True,2025-04-13
+396,Kuruvilla-Barad Restaurant,Italian,50,4.1,True,2026-01-28
+397,"Parmar, Mangat and Koshy Restaurant",South Indian,50,2.5,True,2023-02-20
+398,Bhalla LLC Restaurant,Beverages,37,2.8,True,2023-04-21
+399,Joshi LLC Restaurant,North Indian,27,4.0,True,2024-03-25
+400,Bhardwaj Ltd Restaurant,Healthy Food,12,3.2,True,2023-06-26
+401,Mital-Devan Restaurant,Beverages,20,4.3,True,2022-07-14
+402,"Chatterjee, Sant and Kaur Restaurant",South Indian,40,3.9,True,2024-08-29
+403,"Dhar, Grewal and Om Restaurant",Healthy Food,17,4.7,True,2023-11-18
+404,"Oommen, Master and Pandey Restaurant",Beverages,35,3.4,True,2022-10-29
+405,Gopal-Chopra Restaurant,Desserts,26,3.8,True,2022-10-01
+406,Gupta Ltd Restaurant,Healthy Food,29,3.8,False,2024-10-08
+407,Loyal LLC Restaurant,Fast Food,8,3.6,False,2025-03-10
+408,Kumar-Pathak Restaurant,Chinese,28,3.1,True,2024-05-18
+409,"Raju, Khatri and Deo Restaurant",North Indian,19,3.4,True,2024-01-09
+410,Setty-Palan Restaurant,Italian,7,5.0,True,2022-08-16
+411,Dhar Group Restaurant,South Indian,36,3.6,True,2025-01-06
+412,Iyengar Group Restaurant,Chinese,40,2.7,True,2022-10-17
+413,Kade Group Restaurant,South Indian,2,2.9,True,2024-01-19
+414,Prashad LLC Restaurant,South Indian,34,3.4,True,2024-12-06
+415,Saini LLC Restaurant,Fast Food,1,4.0,True,2022-05-28
+416,Gulati Ltd Restaurant,North Indian,8,2.6,True,2025-02-06
+417,Behl-Pal Restaurant,Italian,23,4.0,True,2024-03-04
+418,Nayak-Sood Restaurant,North Indian,43,3.7,True,2026-02-14
+419,"Dhawan, Brar and Bala Restaurant",North Indian,30,2.7,True,2024-02-11
+420,Naik-Chaudry Restaurant,Fast Food,48,4.2,False,2025-06-18
+421,Raval LLC Restaurant,North Indian,18,4.7,True,2022-06-11
+422,Sathe-Srinivasan Restaurant,South Indian,8,3.1,True,2022-05-28
+423,Chadha-Sibal Restaurant,Beverages,41,2.6,False,2025-03-17
+424,"Mannan, Som and Prakash Restaurant",Desserts,3,3.1,True,2023-08-06
+425,Dhar-Dhawan Restaurant,Desserts,28,2.5,False,2024-06-21
+426,"Bera, Dugar and Sama Restaurant",Fast Food,29,2.8,True,2024-12-10
+427,Apte-Datta Restaurant,Healthy Food,28,4.6,True,2025-05-09
+428,Maharaj PLC Restaurant,Chinese,25,3.7,True,2023-02-16
+429,Walla PLC Restaurant,North Indian,29,4.8,True,2024-06-16
+430,"Padmanabhan, Pradhan and Narain Restaurant",Chinese,42,3.3,True,2023-06-26
+431,"Gola, Hora and Rau Restaurant",North Indian,6,3.3,True,2023-08-09
+432,Hegde-Bera Restaurant,South Indian,20,4.3,True,2025-02-18
+433,Radhakrishnan PLC Restaurant,North Indian,44,4.6,True,2023-05-05
+434,Krishnamurthy-Gopal Restaurant,Fast Food,14,4.4,False,2023-08-06
+435,"Patla, Thakur and Thaker Restaurant",North Indian,30,4.8,True,2025-03-16
+436,Batta Ltd Restaurant,North Indian,1,2.5,False,2024-03-27
+437,Mani-Varty Restaurant,North Indian,21,3.1,False,2022-07-28
+438,"Goyal, Sarna and Wali Restaurant",Desserts,26,2.8,True,2026-02-13
+439,Choudhry-Radhakrishnan Restaurant,South Indian,50,2.7,True,2025-09-10
+440,"De, Kannan and Dada Restaurant",Beverages,27,4.9,True,2022-12-03
+441,"Wali, Nagarajan and Dass Restaurant",North Indian,18,3.6,True,2025-12-13
+442,"Nath, Buch and Walla Restaurant",Chinese,5,3.5,True,2024-02-25
+443,"Dhaliwal, Kade and Dass Restaurant",South Indian,10,3.1,True,2022-06-16
+444,Kapadia LLC Restaurant,Italian,31,2.8,True,2024-12-30
+445,"Edwin, Hayre and Bala Restaurant",Chinese,48,4.1,True,2025-03-26
+446,Vig-Modi Restaurant,Healthy Food,2,3.3,True,2025-08-03
+447,"Balasubramanian, Banik and Kapadia Restaurant",Fast Food,3,4.4,True,2023-02-04
+448,"Borra, Bala and Chahal Restaurant",Desserts,3,4.8,True,2024-01-10
+449,Bhat PLC Restaurant,Fast Food,12,4.3,True,2023-09-24
+450,Krishnan-Subramaniam Restaurant,Beverages,15,3.9,True,2023-11-12
+451,"Pingle, Basu and Sule Restaurant",South Indian,33,4.2,True,2025-05-14
+452,Subramaniam LLC Restaurant,South Indian,15,3.8,True,2023-06-26
+453,"Menon, Rege and Madan Restaurant",Chinese,37,2.8,True,2023-10-12
+454,Bhagat Group Restaurant,North Indian,3,4.6,True,2025-04-02
+455,Pall and Sons Restaurant,North Indian,2,4.9,True,2025-11-05
+456,Wadhwa-Subramaniam Restaurant,Fast Food,45,4.5,True,2023-10-20
+457,Mand-Taneja Restaurant,South Indian,44,4.0,True,2024-02-27
+458,Setty-Halder Restaurant,Healthy Food,30,3.8,True,2024-11-05
+459,Sinha-Natarajan Restaurant,Beverages,22,2.5,True,2025-03-23
+460,Mammen-Bail Restaurant,North Indian,24,2.9,True,2022-12-24
+461,Sahota-Ravel Restaurant,Beverages,25,3.6,True,2024-05-03
+462,"Mall, Borde and Raju Restaurant",North Indian,28,3.4,True,2023-10-24
+463,Bala-Konda Restaurant,Beverages,41,3.9,True,2026-04-30
+464,Kibe-Dora Restaurant,Italian,38,4.1,True,2023-04-22
+465,Sarraf-Bora Restaurant,North Indian,43,3.7,True,2025-04-08
+466,Tella Ltd Restaurant,Chinese,19,2.7,True,2022-10-04
+467,Chaudhary LLC Restaurant,Chinese,4,2.9,True,2026-02-23
+468,Krishna-Chandran Restaurant,Desserts,11,3.4,True,2025-06-26
+469,Shankar and Sons Restaurant,Fast Food,27,2.9,True,2024-07-16
+470,Radhakrishnan-Sunder Restaurant,Beverages,33,4.3,True,2023-04-29
+471,Sarkar LLC Restaurant,Beverages,47,4.8,True,2023-07-05
+472,Kapur-Iyer Restaurant,Beverages,36,3.3,True,2024-03-06
+473,"Toor, Chauhan and Morar Restaurant",Healthy Food,47,4.1,True,2022-07-01
+474,Nigam-Kohli Restaurant,Fast Food,11,4.3,True,2024-09-29
+475,Anand and Sons Restaurant,North Indian,4,3.7,False,2024-04-28
+476,Konda-Yadav Restaurant,Desserts,47,2.6,True,2024-09-03
+477,Pau-Kohli Restaurant,Desserts,33,3.0,True,2024-11-24
+478,Kala Inc Restaurant,Healthy Food,9,4.5,True,2025-01-03
+479,"Som, Mallick and Ranganathan Restaurant",Italian,8,3.3,True,2025-01-27
+480,Bhatnagar-Kala Restaurant,North Indian,31,4.8,True,2025-05-07
+481,"Lall, Edwin and Bhasin Restaurant",Fast Food,39,3.8,True,2024-02-14
+482,"Venkataraman, Mittal and Ratti Restaurant",Beverages,19,3.7,True,2025-11-07
+483,Mittal Group Restaurant,South Indian,26,2.8,True,2024-12-07
+484,Loyal LLC Restaurant,Fast Food,44,3.0,True,2024-06-29
+485,Sule LLC Restaurant,Fast Food,2,4.5,True,2024-08-28
+486,"Naik, Balasubramanian and More Restaurant",Fast Food,28,3.9,True,2025-01-27
+487,Venkatesh Inc Restaurant,North Indian,38,4.1,True,2023-09-18
+488,Sidhu-Keer Restaurant,South Indian,17,4.3,True,2024-08-20
+489,Pant-Sen Restaurant,South Indian,3,3.9,True,2025-11-02
+490,Dhillon Group Restaurant,Beverages,39,3.9,True,2022-12-13
+491,Deol-Kapadia Restaurant,South Indian,34,3.7,True,2024-03-28
+492,Prakash-Dass Restaurant,Fast Food,27,4.7,True,2023-04-21
+493,Madan Inc Restaurant,Chinese,34,3.2,True,2024-09-01
+494,Modi-Sahni Restaurant,Desserts,1,3.5,True,2022-10-25
+495,Gill Group Restaurant,Italian,35,4.3,True,2024-03-14
+496,Bali-Patil Restaurant,Beverages,17,4.4,True,2024-11-11
+497,"Memon, Pingle and Taneja Restaurant",Desserts,42,3.0,True,2023-09-09
+498,Sanghvi-Bora Restaurant,Fast Food,16,3.8,True,2023-10-22
+499,Sarna LLC Restaurant,Desserts,41,4.5,True,2025-02-12
+500,Batra and Sons Restaurant,Chinese,37,3.7,True,2022-05-27
+501,"Sura, Pandey and Oza Restaurant",Healthy Food,46,3.8,True,2024-07-07
+502,Deep-Mitra Restaurant,Healthy Food,12,4.6,True,2026-03-21
+503,"Aurora, Konda and Deo Restaurant",North Indian,38,4.5,False,2024-01-09
+504,"Agarwal, Gulati and Balakrishnan Restaurant",South Indian,37,4.9,True,2024-05-26
+505,Madan LLC Restaurant,Fast Food,30,4.8,True,2024-07-16
+506,Cherian Group Restaurant,Desserts,36,4.2,True,2025-08-01
+507,Chacko-Lanka Restaurant,Desserts,6,2.8,True,2022-11-02
+508,Butala-Chahal Restaurant,Fast Food,22,2.6,True,2025-01-30
+509,Patla Group Restaurant,Desserts,30,4.1,True,2024-06-26
+510,"Barad, Shere and Dey Restaurant",South Indian,20,4.5,False,2024-01-25
+511,Nayak-Buch Restaurant,Fast Food,9,2.5,False,2023-09-23
+512,"Chopra, Sawhney and Menon Restaurant",North Indian,11,4.6,True,2022-07-09
+513,"Narula, Bahri and Lal Restaurant",Chinese,35,3.0,True,2023-05-11
+514,"Cheema, Varty and Mitra Restaurant",Fast Food,4,2.9,True,2023-12-13
+515,Patla Inc Restaurant,Desserts,17,3.9,True,2023-02-13
+516,Mitter-Handa Restaurant,Healthy Food,7,4.4,True,2024-10-30
+517,"Salvi, Prasad and Kurian Restaurant",Desserts,25,3.4,True,2023-10-31
+518,Batta LLC Restaurant,Desserts,41,3.1,True,2022-07-24
+519,Saraf PLC Restaurant,North Indian,17,3.9,True,2023-01-21
+520,Shah-Pandya Restaurant,Fast Food,35,3.8,True,2025-03-05
+521,"Venkataraman, Chacko and Varty Restaurant",South Indian,18,3.6,True,2024-05-25
+522,Pau LLC Restaurant,North Indian,33,3.7,False,2024-10-17
+523,Tata-Balan Restaurant,Healthy Food,49,3.4,True,2024-08-22
+524,Tandon-Dugal Restaurant,Italian,48,3.1,True,2023-01-23
+525,Raman Group Restaurant,North Indian,18,2.8,True,2024-05-28
+526,Narayan-Nazareth Restaurant,Fast Food,34,3.0,False,2022-08-17
+527,Kale LLC Restaurant,Chinese,18,4.9,True,2022-07-29
+528,Barman and Sons Restaurant,Italian,33,4.6,True,2023-03-12
+529,Golla-Sangha Restaurant,Italian,34,3.9,True,2025-03-22
+530,"Shankar, Doshi and Dugar Restaurant",Italian,48,3.8,True,2022-08-29
+531,Bhattacharyya-Uppal Restaurant,South Indian,11,5.0,True,2022-06-25
+532,"Baria, Dalal and Parikh Restaurant",North Indian,29,3.5,True,2022-07-18
+533,Pradhan-Murty Restaurant,Beverages,44,3.5,False,2023-05-03
+534,"De, Dani and Wable Restaurant",Chinese,19,4.2,True,2024-01-20
+535,"Loke, Bawa and Ben Restaurant",Desserts,11,2.7,True,2023-04-02
+536,Ganesh-Babu Restaurant,Chinese,9,4.2,True,2025-10-05
+537,Raghavan LLC Restaurant,Beverages,24,3.9,True,2023-06-09
+538,"Chand, Dasgupta and Walla Restaurant",Fast Food,12,3.9,True,2024-08-15
+539,"Goswami, Bains and Nadkarni Restaurant",Desserts,28,4.8,True,2024-10-05
+540,Bose PLC Restaurant,Healthy Food,17,3.6,True,2025-07-05
+541,Trivedi Inc Restaurant,South Indian,13,3.7,True,2024-04-02
+542,"Misra, Sarkar and Mand Restaurant",South Indian,5,3.1,True,2025-05-23
+543,Parmar Group Restaurant,Desserts,42,3.0,True,2025-06-24
+544,"Doshi, Ganguly and Gour Restaurant",Italian,32,3.9,True,2025-01-25
+545,"Naidu, Sahni and Bhatt Restaurant",Desserts,50,3.0,True,2022-07-11
+546,Bhandari-Borah Restaurant,Desserts,21,2.6,True,2022-12-05
+547,Pillai Ltd Restaurant,South Indian,4,4.4,True,2023-07-13
+548,Badal-Taneja Restaurant,Desserts,39,3.6,True,2023-12-28
+549,"Agrawal, Wali and Dhawan Restaurant",Italian,22,3.4,False,2023-08-05
+550,Sharma LLC Restaurant,North Indian,46,3.1,True,2023-03-25
+551,Kuruvilla Inc Restaurant,Beverages,27,3.1,True,2024-02-16
+552,"Ganguly, Pillay and Kapoor Restaurant",Healthy Food,15,3.8,True,2025-05-28
+553,Kata LLC Restaurant,Healthy Food,28,4.3,True,2025-12-01
+554,Bhatt Inc Restaurant,Fast Food,4,5.0,True,2025-01-22
+555,Choudhary Ltd Restaurant,North Indian,33,3.9,True,2025-06-26
+556,Seth Inc Restaurant,North Indian,26,2.8,True,2023-03-22
+557,Dubey and Sons Restaurant,Healthy Food,29,4.9,True,2024-09-10
+558,Prakash and Sons Restaurant,North Indian,24,2.5,True,2022-06-18
+559,"Purohit, Balasubramanian and Narain Restaurant",Healthy Food,1,4.1,False,2024-10-21
+560,Oza-Krishnamurthy Restaurant,North Indian,29,3.4,True,2026-04-01
+561,Sandhu-Nazareth Restaurant,Chinese,50,4.8,True,2023-10-06
+562,Biswas Inc Restaurant,South Indian,44,4.2,True,2023-10-01
+563,Om-D’Alia Restaurant,Chinese,26,2.9,True,2026-01-14
+564,Kashyap-Sibal Restaurant,North Indian,42,3.9,True,2022-10-26
+565,Warrior Inc Restaurant,Chinese,19,3.8,True,2023-04-07
+566,Sharma-Biswas Restaurant,Fast Food,15,4.8,True,2022-08-07
+567,"Kale, Agate and Bansal Restaurant",Chinese,28,3.7,True,2025-11-22
+568,Bera-Hari Restaurant,Desserts,39,3.6,True,2023-07-03
+569,Bal-Srinivas Restaurant,Italian,1,4.0,True,2023-11-14
+570,Nagy-Grover Restaurant,South Indian,5,4.9,False,2022-10-25
+571,Nori Group Restaurant,Italian,12,5.0,True,2025-05-01
+572,Sandhu-Mukhopadhyay Restaurant,Desserts,30,3.2,True,2026-02-21
+573,Maharaj-Venkatesh Restaurant,Beverages,39,3.6,True,2025-10-02
+574,Malhotra-Dugal Restaurant,South Indian,8,4.3,True,2024-10-20
+575,Kant-Chatterjee Restaurant,North Indian,7,3.9,True,2024-12-09
+576,Yogi Inc Restaurant,Italian,43,4.7,True,2023-01-18
+577,"Batra, Mody and Nazareth Restaurant",Beverages,17,3.0,False,2022-10-14
+578,Seshadri-Memon Restaurant,Fast Food,38,3.9,True,2023-06-01
+579,Savant and Sons Restaurant,North Indian,21,3.6,False,2025-10-30
+580,"Bail, Mandal and Balay Restaurant",Desserts,47,3.2,True,2023-12-13
+581,Sarin-Sant Restaurant,Beverages,15,3.4,True,2025-07-25
+582,"Bhandari, Karpe and Chaudhry Restaurant",Italian,38,2.7,True,2025-01-22
+583,Buch-Handa Restaurant,Beverages,5,2.8,True,2023-03-04
+584,Jaggi-Ahuja Restaurant,Healthy Food,28,3.0,True,2024-03-18
+585,Tata-Mani Restaurant,South Indian,27,4.3,True,2022-08-11
+586,Goyal-Dhar Restaurant,South Indian,22,3.0,True,2024-06-17
+587,Sem Inc Restaurant,Fast Food,33,2.6,False,2025-08-24
+588,"Bhasin, Kota and Kaul Restaurant",Beverages,42,4.7,True,2024-03-30
+589,Kade PLC Restaurant,Fast Food,29,3.7,True,2024-02-29
+590,"Nagar, Varty and Narain Restaurant",Beverages,35,4.6,True,2023-08-18
+591,Khosla-Wadhwa Restaurant,Desserts,39,4.7,True,2025-05-25
+592,"Mangat, Hora and Balakrishnan Restaurant",Beverages,25,3.5,True,2023-12-30
+593,"Pandit, Parekh and Date Restaurant",South Indian,31,4.0,True,2025-04-29
+594,"Sachdeva, Apte and Saxena Restaurant",Desserts,33,4.7,True,2026-02-05
+595,"Seth, Dora and Malhotra Restaurant",Beverages,39,3.8,True,2025-03-22
+596,"Rastogi, Patel and Kashyap Restaurant",Beverages,13,4.8,True,2026-02-01
+597,Das-Salvi Restaurant,Chinese,30,2.9,True,2024-12-17
+598,Parmar LLC Restaurant,Italian,44,3.8,True,2026-04-26
+599,"Master, Zachariah and Kuruvilla Restaurant",Healthy Food,29,3.9,True,2023-01-09
+600,Baria-Goda Restaurant,Healthy Food,25,4.8,True,2022-05-20
+601,Parmer Inc Restaurant,North Indian,20,3.0,True,2023-01-28
+602,Varkey-Pandit Restaurant,Desserts,49,3.2,True,2022-06-15
+603,"Vora, Joshi and Chaudhry Restaurant",Beverages,43,4.4,True,2025-09-21
+604,Padmanabhan-Barman Restaurant,North Indian,5,3.2,True,2026-03-19
+605,"Balan, Kunda and Khare Restaurant",North Indian,41,3.7,True,2023-07-19
+606,Dey and Sons Restaurant,Chinese,9,2.6,True,2025-12-24
+607,Atwal-Rout Restaurant,Fast Food,22,2.6,True,2024-09-01
+608,Ramachandran and Sons Restaurant,Chinese,25,4.4,True,2025-12-09
+609,"Dugar, Sachar and Modi Restaurant",Desserts,38,2.5,True,2023-07-20
+610,"Dewan, Konda and Natarajan Restaurant",Beverages,1,4.1,False,2022-09-24
+611,Vyas-Kapadia Restaurant,South Indian,27,2.6,False,2024-08-16
+612,Nori-Mahal Restaurant,Fast Food,2,3.4,True,2023-08-26
+613,Soman-Agate Restaurant,Healthy Food,29,4.6,True,2025-10-15
+614,Gour-Padmanabhan Restaurant,Healthy Food,41,4.0,True,2023-02-09
+615,Wali-Parmar Restaurant,Fast Food,5,4.5,True,2024-11-27
+616,Krish-Sule Restaurant,North Indian,32,3.3,False,2025-06-03
+617,"Rajagopal, Bhatt and Mahajan Restaurant",Chinese,5,3.6,True,2023-08-13
+618,Maharaj-Das Restaurant,Beverages,37,2.9,True,2025-09-06
+619,"Kaur, Gulati and Wali Restaurant",Healthy Food,24,3.2,True,2023-09-21
+620,Dube-Bora Restaurant,Beverages,29,3.1,True,2024-03-27
+621,Rastogi Group Restaurant,Beverages,26,4.4,True,2023-09-28
+622,Tak-Choudhury Restaurant,Fast Food,8,4.2,True,2023-12-07
+623,Dua Group Restaurant,North Indian,21,4.2,True,2025-06-09
+624,Seshadri and Sons Restaurant,Beverages,24,3.1,True,2022-05-29
+625,Basak Inc Restaurant,Beverages,27,3.9,True,2023-04-13
+626,Mann-Prabhu Restaurant,North Indian,18,4.3,True,2024-08-07
+627,Sinha-Agrawal Restaurant,Healthy Food,46,2.8,True,2022-05-19
+628,"Hayre, Natt and Sanghvi Restaurant",Beverages,5,3.9,True,2026-04-05
+629,"Mishra, Ramakrishnan and Mitter Restaurant",Beverages,7,3.2,True,2024-01-22
+630,Mahal PLC Restaurant,Desserts,27,4.7,True,2022-10-29
+631,Krishna LLC Restaurant,Desserts,36,3.8,True,2023-08-30
+632,"Baral, Mani and Natarajan Restaurant",North Indian,6,3.0,True,2023-05-22
+633,"Dar, Dugar and Dash Restaurant",Fast Food,1,3.3,True,2025-07-10
+634,Bhalla PLC Restaurant,Chinese,32,3.5,True,2026-02-23
+635,"Ganguly, Chaudhary and Kalla Restaurant",South Indian,28,2.9,True,2025-10-04
+636,Jha Group Restaurant,South Indian,48,4.2,True,2025-02-13
+637,Ravi-Mani Restaurant,Desserts,1,4.3,True,2026-02-17
+638,Cheema-Choudhary Restaurant,Fast Food,38,2.9,True,2022-11-29
+639,Buch Ltd Restaurant,Fast Food,5,4.4,True,2025-03-15
+640,Bansal-Kuruvilla Restaurant,Italian,20,3.0,False,2022-10-23
+641,Divan-Sama Restaurant,Chinese,30,3.1,True,2022-05-21
+642,Wable Ltd Restaurant,Chinese,49,2.8,True,2025-09-18
+643,"Jha, Dasgupta and Subramaniam Restaurant",Beverages,31,3.2,False,2023-04-22
+644,Raju-Natarajan Restaurant,Italian,43,4.2,True,2022-11-29
+645,Sharma-Sinha Restaurant,Beverages,38,4.9,True,2024-09-07
+646,Balasubramanian LLC Restaurant,South Indian,22,4.5,True,2024-02-15
+647,Gopal Ltd Restaurant,North Indian,50,4.6,True,2024-07-24
+648,"Warrior, Sastry and Buch Restaurant",North Indian,40,2.8,True,2022-07-16
+649,Mani LLC Restaurant,Italian,18,3.9,False,2024-06-04
+650,Mutti Group Restaurant,Desserts,17,4.6,True,2022-12-30
+651,Mukhopadhyay PLC Restaurant,Chinese,48,2.8,True,2024-01-31
+652,"Jayaraman, Contractor and Raval Restaurant",Italian,26,3.8,True,2023-04-27
+653,"Koshy, Khalsa and Dhaliwal Restaurant",Chinese,39,4.2,True,2025-05-02
+654,Barman PLC Restaurant,Desserts,23,3.3,True,2023-06-07
+655,Bail Group Restaurant,Italian,21,2.8,True,2023-10-12
+656,Venkataraman PLC Restaurant,Beverages,12,4.9,True,2024-08-02
+657,Kapur-Aurora Restaurant,Chinese,8,3.3,True,2024-08-23
+658,Mallick-Banik Restaurant,North Indian,35,4.2,True,2022-06-08
+659,Sant-Mammen Restaurant,Chinese,7,3.2,True,2025-06-20
+660,Ghose-Kannan Restaurant,Beverages,17,3.2,False,2023-07-19
+661,Tailor and Sons Restaurant,Desserts,38,2.9,True,2022-11-06
+662,Bail-Mutti Restaurant,Italian,11,4.9,True,2024-01-27
+663,Kade PLC Restaurant,Chinese,5,3.1,True,2024-04-04
+664,"Kala, Dani and Lal Restaurant",South Indian,37,3.9,True,2022-09-11
+665,"Nori, Lanka and Ben Restaurant",South Indian,29,4.9,True,2025-02-06
+666,"Goda, Dada and Murty Restaurant",Fast Food,40,4.6,True,2022-11-19
+667,Kara PLC Restaurant,Chinese,39,4.0,True,2024-06-09
+668,"Thaman, Lad and Gaba Restaurant",Fast Food,31,3.8,True,2024-05-23
+669,Patil and Sons Restaurant,Italian,22,4.4,True,2023-06-25
+670,Memon-Mistry Restaurant,Beverages,28,3.6,True,2024-07-05
+671,Bora-Gade Restaurant,Healthy Food,43,4.9,True,2024-08-28
+672,"Sarna, Grover and Lala Restaurant",South Indian,50,4.7,True,2024-03-01
+673,Ray PLC Restaurant,Beverages,40,2.7,True,2024-07-16
+674,Chada Inc Restaurant,Healthy Food,7,3.3,True,2025-06-17
+675,Soni-Pandey Restaurant,Italian,8,3.0,False,2025-02-05
+676,"Bhattacharyya, Amble and Dube Restaurant",Italian,10,3.6,True,2025-04-06
+677,Bhat Group Restaurant,South Indian,2,5.0,False,2025-01-18
+678,Madan Inc Restaurant,North Indian,14,2.9,True,2024-12-08
+679,Baria Inc Restaurant,South Indian,40,4.6,True,2023-04-20
+680,Wagle Inc Restaurant,Fast Food,14,3.4,True,2022-05-21
+681,Mital-Chaudhari Restaurant,North Indian,26,4.3,True,2022-09-20
+682,Dass and Sons Restaurant,South Indian,41,4.1,True,2023-10-14
+683,Anne-Mukherjee Restaurant,Beverages,14,4.4,True,2025-09-18
+684,"Chanda, Batra and Swaminathan Restaurant",North Indian,24,4.0,True,2023-03-15
+685,"Tandon, Bal and Parsa Restaurant",Desserts,33,3.4,True,2026-01-10
+686,Nayar-Bala Restaurant,North Indian,50,3.4,True,2023-04-05
+687,Ganesh-Pradhan Restaurant,Italian,2,2.9,True,2022-07-03
+688,"Bhardwaj, Lanka and Babu Restaurant",Healthy Food,26,3.5,True,2023-04-16
+689,Sami-Buch Restaurant,Fast Food,43,3.0,True,2023-03-30
+690,"Chakrabarti, Kurian and Mander Restaurant",Chinese,2,3.0,False,2023-10-05
+691,"Chana, Toor and Bal Restaurant",Italian,21,3.7,True,2025-11-05
+692,Deo PLC Restaurant,South Indian,16,4.1,True,2023-10-17
+693,Mitter PLC Restaurant,Italian,32,2.7,False,2024-03-26
+694,Gala-Chatterjee Restaurant,Chinese,44,3.8,True,2026-01-24
+695,"Baria, Sahota and Sathe Restaurant",Beverages,29,3.8,True,2023-06-19
+696,"Kata, Shanker and Vig Restaurant",Italian,43,3.1,True,2024-05-15
+697,Baral-Warrior Restaurant,South Indian,5,4.7,False,2024-12-05
+698,"Pai, Mutti and Tiwari Restaurant",North Indian,30,3.1,True,2022-09-02
+699,Om PLC Restaurant,Fast Food,3,3.9,True,2023-08-15
+700,Madan-Dhillon Restaurant,North Indian,3,4.8,True,2025-06-28
+701,Yogi LLC Restaurant,Italian,29,4.8,True,2024-08-24
+702,Sachdeva-Kashyap Restaurant,Desserts,36,2.8,True,2024-08-26
+703,"Acharya, Dora and Mahajan Restaurant",Desserts,12,3.9,True,2025-08-30
+704,Mahal Ltd Restaurant,Beverages,34,4.1,True,2024-03-24
+705,Bora-Gara Restaurant,North Indian,37,4.4,True,2023-08-27
+706,Trivedi-Khurana Restaurant,Desserts,30,3.2,True,2025-07-27
+707,Dass PLC Restaurant,Italian,39,3.0,True,2025-11-22
+708,Karan Group Restaurant,North Indian,38,2.5,True,2023-03-03
+709,Ganguly-Lad Restaurant,South Indian,28,3.7,True,2023-07-08
+710,Narang-Sinha Restaurant,Italian,26,4.6,False,2023-01-27
+711,"Sarkar, Kibe and Narasimhan Restaurant",Fast Food,20,2.7,True,2024-07-23
+712,Sehgal-Nagar Restaurant,North Indian,30,3.1,True,2023-02-12
+713,"Chada, Kari and Korpal Restaurant",Beverages,24,3.2,True,2022-07-11
+714,Din-Barad Restaurant,Healthy Food,40,3.0,True,2022-05-30
+715,Sani Group Restaurant,Desserts,3,3.9,True,2024-02-06
+716,Nori LLC Restaurant,North Indian,43,4.4,True,2023-05-05
+717,Sehgal-Prakash Restaurant,Chinese,19,2.8,True,2022-09-04
+718,Jain Inc Restaurant,Italian,12,4.3,True,2025-09-19
+719,"Rama, Hayre and Kulkarni Restaurant",Fast Food,19,3.6,True,2022-07-22
+720,Sampath LLC Restaurant,North Indian,36,3.4,False,2023-10-19
+721,Venkatesh LLC Restaurant,Healthy Food,32,4.5,True,2026-04-10
+722,Jain Group Restaurant,South Indian,40,3.1,True,2023-09-30
+723,"Mani, Vaidya and Bhalla Restaurant",Beverages,4,4.2,True,2026-02-23
+724,Bandi-Butala Restaurant,South Indian,33,3.9,True,2022-10-09
+725,Bhatt-Doctor Restaurant,Desserts,43,3.4,True,2025-09-06
+726,"Kapoor, Kade and Dhawan Restaurant",Fast Food,19,4.3,True,2024-08-10
+727,Sem and Sons Restaurant,North Indian,25,3.3,True,2025-04-25
+728,Madan-Hegde Restaurant,Beverages,11,4.6,True,2026-05-14
+729,Kapadia-Tandon Restaurant,Chinese,4,4.8,True,2026-03-26
+730,"Bansal, Saran and Jhaveri Restaurant",Italian,25,5.0,True,2025-01-02
+731,"Venkatesh, Badal and Deol Restaurant",Chinese,21,4.5,True,2023-08-20
+732,Keer-Sahota Restaurant,Healthy Food,3,3.9,True,2025-02-21
+733,Kibe-Dora Restaurant,Beverages,46,2.9,True,2023-02-16
+734,Narang-Gola Restaurant,North Indian,40,5.0,True,2023-10-26
+735,Prakash Inc Restaurant,North Indian,23,2.8,False,2024-09-13
+736,Goswami PLC Restaurant,Desserts,22,3.4,True,2024-06-26
+737,Soni-Prakash Restaurant,Healthy Food,34,4.0,True,2024-07-16
+738,Gola-Tandon Restaurant,North Indian,47,3.8,True,2022-05-20
+739,Hayer-Karpe Restaurant,North Indian,10,3.6,True,2022-09-23
+740,"Jhaveri, Soman and Ganesh Restaurant",South Indian,7,4.1,True,2024-02-17
+741,Kanda-Vaidya Restaurant,North Indian,21,4.8,True,2025-03-07
+742,Mand-Wable Restaurant,Beverages,25,4.2,True,2025-10-16
+743,Rajan Group Restaurant,Desserts,33,3.8,True,2024-10-25
+744,"Mistry, Khanna and Zachariah Restaurant",Healthy Food,48,4.3,True,2025-07-05
+745,Banik PLC Restaurant,South Indian,19,4.9,True,2022-09-05
+746,"Rana, Bal and Chaudhary Restaurant",North Indian,19,3.1,True,2026-03-26
+747,"Muni, Chandran and Babu Restaurant",South Indian,11,4.2,True,2024-12-04
+748,Ratti-Banerjee Restaurant,Beverages,23,4.5,True,2024-11-27
+749,Dugar-Chowdhury Restaurant,Italian,40,4.4,True,2024-01-02
+750,Halder-Bains Restaurant,North Indian,20,3.3,False,2024-03-26
+751,Gola-Sarna Restaurant,Desserts,45,2.8,True,2024-08-31
+752,"Dhawan, Choudhry and Vaidya Restaurant",Chinese,12,3.1,True,2022-12-02
+753,Kannan-Som Restaurant,Fast Food,39,4.7,True,2025-01-28
+754,Basak-Baria Restaurant,Healthy Food,30,2.9,True,2023-12-29
+755,"Balay, Nagar and Hora Restaurant",Italian,50,5.0,True,2025-03-25
+756,Loke-Varma Restaurant,Desserts,49,4.7,True,2026-02-07
+757,Hegde Ltd Restaurant,South Indian,40,4.8,True,2025-05-08
+758,"Ravi, Jayaraman and Kata Restaurant",Beverages,27,4.3,True,2023-08-31
+759,Dhillon PLC Restaurant,Italian,27,3.5,True,2024-05-04
+760,"Thakur, Patel and Sachdeva Restaurant",Beverages,35,3.9,True,2025-05-05
+761,"Deep, Bhatti and Banik Restaurant",Chinese,37,4.8,True,2025-09-17
+762,Tata-Lala Restaurant,Desserts,11,3.7,True,2025-07-07
+763,Pradhan LLC Restaurant,Italian,45,2.8,False,2022-06-30
+764,"Vasa, Subramaniam and Muni Restaurant",Fast Food,21,3.4,True,2024-04-04
+765,"Hayre, Naik and Batra Restaurant",Desserts,3,3.7,True,2023-11-01
+766,Kapadia-Johal Restaurant,Healthy Food,4,3.9,True,2024-03-03
+767,"Raval, Oak and Sarraf Restaurant",Italian,2,3.6,True,2025-07-28
+768,Bir Group Restaurant,Italian,43,4.9,True,2025-05-16
+769,Jha-Vasa Restaurant,Italian,5,4.0,True,2024-03-28
+770,Kata-Kala Restaurant,South Indian,8,4.9,True,2025-12-02
+771,Khalsa-Sawhney Restaurant,Italian,3,2.5,False,2023-09-29
+772,Varghese LLC Restaurant,Chinese,28,2.6,True,2025-06-27
+773,Kar-Lala Restaurant,Desserts,8,2.7,True,2024-06-17
+774,Keer-Shukla Restaurant,Healthy Food,43,2.9,True,2026-05-11
+775,"Dube, Palla and Chopra Restaurant",Italian,21,3.2,True,2023-04-21
+776,Nadkarni Group Restaurant,Chinese,15,4.2,True,2026-03-16
+777,"Kant, Pandit and Deep Restaurant",Healthy Food,27,2.9,True,2022-09-28
+778,Shenoy PLC Restaurant,Desserts,17,3.9,True,2022-08-07
+779,"Krish, Dhillon and Prakash Restaurant",Beverages,37,4.4,True,2025-12-31
+780,"Naik, Luthra and Guha Restaurant",Fast Food,36,3.9,True,2026-03-01
+781,Raj-Pradhan Restaurant,Chinese,40,4.6,True,2022-12-02
+782,"Pall, Choudhry and Saini Restaurant",Fast Food,38,3.3,True,2024-03-03
+783,Shere-Roy Restaurant,Fast Food,47,4.8,True,2022-09-12
+784,Bera PLC Restaurant,Beverages,11,4.6,True,2025-03-25
+785,"Saini, Master and Hari Restaurant",Italian,22,4.9,True,2023-08-13
+786,Bajaj Ltd Restaurant,Desserts,24,4.5,True,2026-02-07
+787,Solanki-Dasgupta Restaurant,South Indian,49,4.6,True,2025-12-07
+788,Bath Group Restaurant,Italian,14,2.6,True,2023-11-20
+789,Mitter-Trivedi Restaurant,Chinese,27,4.5,True,2024-09-19
+790,Gala-Basak Restaurant,North Indian,47,3.7,True,2023-06-19
+791,Biswas-Deshpande Restaurant,North Indian,7,2.9,True,2022-12-25
+792,Kadakia PLC Restaurant,Desserts,31,4.4,True,2022-09-06
+793,Apte Inc Restaurant,Desserts,40,4.6,True,2025-06-24
+794,"Palan, Deshpande and Rana Restaurant",Healthy Food,38,3.4,True,2025-08-15
+795,Dasgupta-Nayar Restaurant,Italian,16,3.5,True,2023-01-18
+796,Sama PLC Restaurant,South Indian,20,3.5,True,2026-01-28
+797,"Anand, Gala and Keer Restaurant",South Indian,36,4.0,True,2023-07-30
+798,Baria-Deo Restaurant,Italian,12,3.3,True,2023-03-23
+799,Sen Group Restaurant,Beverages,4,3.6,True,2024-10-12
+800,Kalita Ltd Restaurant,North Indian,8,3.7,True,2022-07-25
+801,Rajagopalan and Sons Restaurant,Chinese,6,2.7,True,2025-06-05
+802,"Shere, Manda and Virk Restaurant",Beverages,18,4.9,True,2026-03-24
+803,"Srinivasan, Dewan and Patla Restaurant",South Indian,48,4.0,False,2024-11-30
+804,"Shetty, Yohannan and Mutti Restaurant",Italian,14,4.7,True,2023-04-17
+805,Saraf-Mukherjee Restaurant,Beverages,46,3.1,True,2023-10-12
+806,"Bobal, Mammen and Pau Restaurant",Beverages,44,4.2,True,2022-08-08
+807,Taneja-Tiwari Restaurant,Beverages,23,2.6,True,2023-01-29
+808,Pradhan and Sons Restaurant,Fast Food,26,3.4,True,2023-06-03
+809,"Sethi, Pingle and Brahmbhatt Restaurant",Beverages,50,3.7,True,2025-07-07
+810,Mallick-Bail Restaurant,Healthy Food,42,4.9,True,2025-02-03
+811,Lad-Kothari Restaurant,South Indian,21,4.9,True,2023-07-04
+812,"Korpal, Tata and Chhabra Restaurant",Chinese,39,3.3,True,2025-03-08
+813,Agrawal Group Restaurant,Italian,50,4.2,True,2024-12-24
+814,Varma-Naidu Restaurant,Italian,22,3.9,True,2022-06-05
+815,"Seshadri, Srinivas and Rai Restaurant",Desserts,27,4.7,True,2025-01-11
+816,Pingle and Sons Restaurant,Fast Food,44,4.1,True,2026-02-05
+817,Khare LLC Restaurant,Italian,20,4.5,True,2025-02-07
+818,Balan PLC Restaurant,Italian,15,3.1,True,2024-06-19
+819,"Madan, Sathe and Deo Restaurant",South Indian,4,3.0,True,2023-03-14
+820,Comar and Sons Restaurant,Italian,17,2.6,True,2022-11-25
+821,Ganesan-Gala Restaurant,Beverages,22,3.6,True,2025-08-04
+822,"Toor, Doshi and Dua Restaurant",Healthy Food,12,2.9,True,2022-11-27
+823,Palla-Gulati Restaurant,Italian,9,2.8,True,2022-07-10
+824,Shroff PLC Restaurant,South Indian,46,4.8,True,2022-05-21
+825,"Ramakrishnan, Munshi and Yogi Restaurant",Fast Food,50,5.0,True,2023-09-13
+826,"Gill, Jha and Datta Restaurant",Italian,37,4.0,True,2024-12-26
+827,Wali Inc Restaurant,Healthy Food,26,5.0,True,2024-09-16
+828,"Bajaj, Sekhon and Ray Restaurant",Beverages,48,5.0,True,2026-02-03
+829,"Nath, Madan and Ahuja Restaurant",Italian,45,3.0,True,2022-11-11
+830,"Kalla, Bains and Sura Restaurant",Fast Food,14,3.2,False,2024-12-01
+831,Savant Ltd Restaurant,Chinese,46,2.6,True,2023-05-21
+832,Prashad Group Restaurant,Chinese,44,3.2,True,2024-09-15
+833,"Ravel, Nadkarni and Bhardwaj Restaurant",Healthy Food,28,4.3,False,2024-09-25
+834,"Kalita, Sinha and Jha Restaurant",Desserts,2,4.1,True,2025-02-06
+835,Khatri and Sons Restaurant,Chinese,35,3.3,True,2025-12-20
+836,Sandal-Upadhyay Restaurant,Desserts,17,2.9,False,2023-01-29
+837,Barad-Verma Restaurant,South Indian,14,4.0,True,2026-03-11
+838,"Kibe, Sunder and Prakash Restaurant",Chinese,23,3.4,True,2023-08-21
+839,"Gulati, Lall and Parsa Restaurant",Italian,37,3.4,True,2024-02-15
+840,Puri Ltd Restaurant,Beverages,33,4.1,True,2022-08-26
+841,De-Chandran Restaurant,Healthy Food,47,5.0,True,2023-10-13
+842,"Sandal, Cherian and Shukla Restaurant",Healthy Food,45,3.0,True,2025-11-11
+843,Batta-Dara Restaurant,Healthy Food,10,4.8,True,2025-02-09
+844,Ramesh-Bora Restaurant,South Indian,1,4.8,False,2023-01-31
+845,"Ghosh, Kapadia and Gour Restaurant",North Indian,34,4.7,True,2025-06-28
+846,Kata-Randhawa Restaurant,Beverages,23,3.4,False,2024-03-11
+847,Arora Ltd Restaurant,South Indian,42,3.9,True,2025-06-12
+848,Munshi Ltd Restaurant,North Indian,10,3.8,True,2024-12-16
+849,Nayak and Sons Restaurant,North Indian,18,3.2,True,2023-02-18
+850,Dora-Bhasin Restaurant,Beverages,33,3.7,True,2024-06-29
+851,Sidhu PLC Restaurant,Italian,46,3.7,True,2026-03-04
+852,Bhatia LLC Restaurant,Italian,10,2.5,False,2026-05-15
+853,"Bir, Lata and Chhabra Restaurant",North Indian,37,2.7,False,2025-08-13
+854,"Dar, Goda and Oak Restaurant",North Indian,13,4.0,True,2023-06-07
+855,Vig and Sons Restaurant,Italian,34,4.7,True,2023-08-11
+856,Khalsa LLC Restaurant,South Indian,42,2.6,True,2023-10-08
+857,Varughese-Balakrishnan Restaurant,South Indian,9,2.9,True,2024-08-31
+858,"Nagar, Chhabra and Sheth Restaurant",Fast Food,2,2.7,True,2025-02-02
+859,Ratti Ltd Restaurant,Italian,30,2.6,True,2025-10-22
+860,Pai-Hayer Restaurant,South Indian,37,4.9,True,2025-07-15
+861,"Padmanabhan, Sami and Bobal Restaurant",Italian,3,2.6,True,2024-04-23
+862,Gade-Sundaram Restaurant,Fast Food,22,2.8,True,2022-12-29
+863,Varghese LLC Restaurant,Chinese,13,4.0,True,2026-02-10
+864,"Kanda, Jain and Dada Restaurant",Beverages,41,4.9,True,2025-06-06
+865,"Tata, Butala and Raju Restaurant",Chinese,31,3.2,True,2022-10-25
+866,"Sachdev, Jayaraman and Vohra Restaurant",Beverages,48,2.6,True,2023-05-27
+867,"D’Alia, Purohit and Vohra Restaurant",South Indian,4,3.6,True,2024-12-22
+868,Palan-Iyengar Restaurant,Italian,27,2.7,True,2023-06-18
+869,Shankar Group Restaurant,Beverages,22,4.1,True,2022-07-09
+870,"Sidhu, Sibal and Nath Restaurant",Beverages,36,4.3,True,2022-07-17
+871,"Madan, Kulkarni and Ramakrishnan Restaurant",Chinese,10,4.3,True,2024-06-14
+872,Bandi Group Restaurant,Desserts,50,4.7,True,2024-05-10
+873,Vyas and Sons Restaurant,Healthy Food,5,3.0,True,2023-08-31
+874,"Muni, Sanghvi and Mody Restaurant",Desserts,1,4.0,True,2022-07-02
+875,Sheth-Iyer Restaurant,Italian,23,3.1,True,2024-08-19
+876,Chakraborty PLC Restaurant,Beverages,18,2.7,True,2026-02-05
+877,Amble-Viswanathan Restaurant,Fast Food,46,3.8,True,2023-05-23
+878,Mann PLC Restaurant,Beverages,6,4.5,True,2026-04-12
+879,Bose-Varughese Restaurant,Fast Food,33,2.7,True,2025-11-01
+880,"Sharma, Rastogi and Mutti Restaurant",Healthy Food,29,4.7,True,2025-07-28
+881,"Raghavan, Golla and Garg Restaurant",Healthy Food,1,4.1,True,2026-04-30
+882,"Wagle, Puri and Dhillon Restaurant",Italian,2,3.5,True,2023-05-05
+883,Shetty-Palla Restaurant,Chinese,36,4.0,True,2025-04-12
+884,Brar Group Restaurant,South Indian,25,4.5,True,2025-07-10
+885,Thakkar Ltd Restaurant,Beverages,31,2.7,True,2023-10-16
+886,"Chahal, Minhas and Pal Restaurant",Fast Food,16,2.7,True,2024-04-11
+887,Buch Ltd Restaurant,Italian,42,4.9,True,2026-01-29
+888,"Bahri, Chaudhry and Mohanty Restaurant",Desserts,12,2.9,True,2025-09-23
+889,Patla Inc Restaurant,Chinese,23,3.1,True,2023-01-10
+890,Bhandari-Khosla Restaurant,Italian,40,3.5,True,2023-08-30
+891,Pandya-Parikh Restaurant,Healthy Food,39,2.7,False,2022-06-17
+892,Sem PLC Restaurant,Beverages,19,3.2,False,2025-05-05
+893,Amble LLC Restaurant,Italian,6,4.7,True,2023-06-20
+894,Choudhury-Issac Restaurant,Healthy Food,21,3.2,True,2022-06-01
+895,Ahluwalia LLC Restaurant,Beverages,42,4.4,True,2023-03-29
+896,"Hari, Dugar and Narayanan Restaurant",Chinese,44,4.6,True,2024-07-25
+897,Grover-Oommen Restaurant,Chinese,43,2.9,True,2026-02-07
+898,Chandra-Batta Restaurant,Fast Food,17,4.1,True,2022-06-17
+899,Mand-Bhatia Restaurant,North Indian,4,3.0,True,2025-01-28
+900,Jaggi Group Restaurant,Italian,10,4.8,True,2022-06-08
+901,"Bhargava, Uppal and Manne Restaurant",North Indian,31,3.4,False,2024-08-30
+902,Borra-Deshpande Restaurant,Desserts,1,3.5,True,2024-01-05
+903,Menon Inc Restaurant,South Indian,24,3.6,True,2025-11-02
+904,Chopra Ltd Restaurant,Italian,28,4.8,True,2023-05-13
+905,Deo Ltd Restaurant,Desserts,24,4.0,True,2026-03-21
+906,Merchant PLC Restaurant,Italian,38,3.4,True,2023-12-01
+907,Kumer Ltd Restaurant,Healthy Food,12,4.6,True,2025-10-30
+908,Bala and Sons Restaurant,Italian,17,3.4,True,2023-03-28
+909,"Sanghvi, Chahal and Comar Restaurant",Italian,27,4.7,True,2025-12-17
+910,Varkey-Kaur Restaurant,Italian,25,4.3,True,2026-04-22
+911,Tank-Dey Restaurant,Beverages,27,4.9,True,2026-05-11
+912,Dube LLC Restaurant,Fast Food,17,4.7,True,2022-10-31
+913,Amble-Iyengar Restaurant,Desserts,27,4.7,True,2024-05-15
+914,"Tak, Bumb and Kumer Restaurant",Desserts,46,4.8,True,2026-04-19
+915,"Arora, Wason and Sibal Restaurant",Desserts,1,4.8,True,2022-10-20
+916,Golla-Kothari Restaurant,Healthy Food,16,2.8,True,2022-07-26
+917,"Maharaj, Kannan and Kibe Restaurant",Italian,43,3.0,False,2025-06-23
+918,"Raval, Rajagopalan and Kala Restaurant",Beverages,9,2.6,True,2026-05-08
+919,Madan-Wali Restaurant,Italian,7,2.8,True,2025-06-22
+920,Chokshi and Sons Restaurant,Italian,35,3.6,True,2022-12-25
+921,Mann Inc Restaurant,Healthy Food,9,3.3,False,2025-06-01
+922,"Bir, Ghosh and Dasgupta Restaurant",Chinese,39,3.9,False,2023-03-07
+923,"Krish, Modi and Minhas Restaurant",Italian,39,3.2,False,2026-02-22
+924,"Bedi, Vala and Gupta Restaurant",Fast Food,9,3.9,True,2024-10-20
+925,Singh and Sons Restaurant,Chinese,5,4.8,True,2024-02-29
+926,Khalsa-Prabhakar Restaurant,Desserts,19,4.5,True,2023-04-14
+927,Kale Inc Restaurant,South Indian,16,4.7,True,2025-10-03
+928,"Borra, Parekh and Batta Restaurant",Healthy Food,24,4.9,False,2025-05-01
+929,"Bera, Kothari and Thaman Restaurant",Fast Food,26,4.4,True,2023-05-13
+930,Banik-Vora Restaurant,Fast Food,46,4.0,True,2023-08-17
+931,Merchant-Saraf Restaurant,Fast Food,29,2.9,True,2025-06-01
+932,"Nagi, Atwal and Roy Restaurant",Fast Food,24,2.5,True,2024-11-07
+933,Prabhu-Chaudry Restaurant,North Indian,4,4.5,True,2026-02-18
+934,Mangat-Kulkarni Restaurant,Healthy Food,47,3.2,True,2023-06-17
+935,Warrior-Ganesan Restaurant,Italian,16,2.7,True,2023-06-12
+936,Rege-Sarraf Restaurant,Beverages,4,4.0,True,2026-03-05
+937,Bora PLC Restaurant,South Indian,41,2.5,True,2024-05-23
+938,Nadig and Sons Restaurant,Chinese,1,3.4,True,2024-03-15
+939,Pant LLC Restaurant,Healthy Food,15,3.1,True,2025-12-31
+940,Sanghvi PLC Restaurant,Chinese,25,4.5,True,2024-02-25
+941,Nayak-Jhaveri Restaurant,Healthy Food,15,4.3,True,2023-02-09
+942,"Gandhi, Lanka and Garg Restaurant",South Indian,26,3.2,True,2026-05-07
+943,"D’Alia, Chowdhury and Setty Restaurant",Italian,41,3.9,True,2022-10-19
+944,Badal-Gandhi Restaurant,Chinese,2,3.6,True,2023-07-15
+945,"Barman, Rattan and Bera Restaurant",Desserts,22,3.0,True,2023-05-31
+946,Muni-Ramakrishnan Restaurant,Chinese,37,4.2,True,2023-08-11
+947,"Murty, Soman and Chaudhuri Restaurant",Beverages,43,3.7,True,2022-10-13
+948,"Mukhopadhyay, Menon and Bhargava Restaurant",North Indian,47,4.1,True,2026-03-13
+949,"Bhalla, Ramachandran and Bhatt Restaurant",Healthy Food,43,2.6,True,2025-08-24
+950,Agate-Agarwal Restaurant,Chinese,18,3.1,False,2024-09-04
+951,Bail-Shah Restaurant,Beverages,14,4.6,True,2023-05-01
+952,"Ramakrishnan, Nagi and Barman Restaurant",Fast Food,25,2.6,True,2025-10-22
+953,Sandhu Inc Restaurant,Beverages,31,4.6,True,2025-11-02
+954,"Mittal, Pradhan and Anne Restaurant",North Indian,44,2.5,False,2025-03-01
+955,"Yohannan, Jain and Purohit Restaurant",Italian,8,3.5,True,2025-06-25
+956,Kadakia and Sons Restaurant,South Indian,38,2.8,True,2022-09-24
+957,Dutta-Pall Restaurant,Beverages,32,4.7,True,2024-10-13
+958,Muni-Garde Restaurant,Fast Food,41,4.1,True,2025-12-22
+959,"Comar, Sengupta and Wagle Restaurant",Chinese,21,3.5,True,2023-05-03
+960,Lata-Handa Restaurant,Fast Food,30,3.6,True,2022-11-02
+961,Vasa Group Restaurant,Healthy Food,22,3.8,True,2025-07-17
+962,Singhal Inc Restaurant,North Indian,46,3.8,True,2025-10-02
+963,Sharma-Yogi Restaurant,Chinese,42,3.4,True,2024-12-19
+964,"Mani, Kanda and Iyengar Restaurant",Chinese,40,2.9,True,2025-09-13
+965,Raman and Sons Restaurant,Beverages,18,4.4,True,2024-12-26
+966,Mittal-Bajaj Restaurant,Desserts,38,4.9,True,2024-08-09
+967,"Soni, Warrior and Gandhi Restaurant",Fast Food,9,3.1,True,2024-05-01
+968,Sundaram Ltd Restaurant,Desserts,36,3.2,True,2024-05-24
+969,Kakar-Dutta Restaurant,Italian,44,2.7,True,2023-05-13
+970,"Lad, Kunda and Shankar Restaurant",Chinese,32,5.0,True,2025-10-02
+971,Kumer Inc Restaurant,South Indian,11,4.0,True,2023-03-20
+972,Barad-Virk Restaurant,Beverages,38,3.4,True,2025-02-05
+973,"Mukhopadhyay, Dutta and Doshi Restaurant",Fast Food,33,4.6,True,2023-09-02
+974,Vora-Tailor Restaurant,Desserts,22,3.4,True,2023-12-06
+975,"Chauhan, Buch and Samra Restaurant",Beverages,18,3.8,False,2024-10-14
+976,"Jhaveri, Tripathi and Barman Restaurant",Beverages,26,3.4,True,2025-01-20
+977,Nagarajan Group Restaurant,Desserts,2,4.5,False,2024-05-25
+978,Gill Ltd Restaurant,Chinese,40,3.1,False,2025-01-16
+979,Dara-Bawa Restaurant,Desserts,15,4.9,True,2024-12-05
+980,Gaba LLC Restaurant,Healthy Food,23,3.6,True,2023-12-20
+981,Kaur PLC Restaurant,North Indian,21,2.6,True,2023-06-10
+982,Gokhale Inc Restaurant,Italian,30,2.6,True,2024-03-31
+983,Kashyap PLC Restaurant,South Indian,9,4.1,True,2022-07-06
+984,Jain Group Restaurant,North Indian,49,5.0,True,2025-07-08
+985,Yogi-Kamdar Restaurant,Desserts,27,2.6,True,2025-03-10
+986,Sachdev Group Restaurant,Beverages,22,3.0,True,2024-06-24
+987,"Rana, Bhagat and Raju Restaurant",Chinese,48,3.5,True,2024-07-27
+988,"Brar, Subramanian and Butala Restaurant",Desserts,49,5.0,True,2024-09-30
+989,"Patla, Salvi and Gopal Restaurant",South Indian,33,3.6,True,2023-01-26
+990,Suri Inc Restaurant,Desserts,8,3.0,False,2023-04-01
+991,"Kapoor, Chowdhury and Ramaswamy Restaurant",Fast Food,46,4.5,True,2025-01-04
+992,Khurana Group Restaurant,South Indian,10,4.9,True,2025-12-23
+993,Barad-Roy Restaurant,South Indian,27,4.7,False,2025-09-03
+994,Rajagopalan PLC Restaurant,Chinese,8,4.9,True,2024-02-05
+995,"Maharaj, Babu and Dara Restaurant",Italian,10,2.6,True,2022-10-05
+996,Chaudhary-Mannan Restaurant,Italian,35,4.6,True,2025-10-25
+997,Kaur Group Restaurant,South Indian,11,4.4,True,2023-05-08
+998,"Kapadia, Sarkar and Saini Restaurant",Chinese,22,4.4,True,2025-10-21
+999,Singh-Varty Restaurant,Beverages,4,4.8,True,2024-03-20
+1000,"Naik, Chander and Patil Restaurant",Healthy Food,9,4.2,True,2026-01-01

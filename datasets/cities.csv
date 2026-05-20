@@ -1,0 +1,51 @@
+city_id,city_name,state,tier
+1,Nagpur,Telangana,Tier 2
+2,Sambalpur,Haryana,Tier 3
+3,Kota,Sikkim,Tier 3
+4,Gudivada,Maharashtra,Tier 2
+5,Ludhiana,Assam,Tier 1
+6,Muzaffarpur,Mizoram,Tier 1
+7,Kishanganj,Gujarat,Tier 1
+8,Muzaffarnagar,Manipur,Tier 3
+9,Chennai,Tripura,Tier 2
+10,Bhusawal,Karnataka,Tier 3
+11,Bhatpara,Gujarat,Tier 1
+12,Kota,Assam,Tier 3
+13,Jalandhar,Kerala,Tier 3
+14,Mahbubnagar,Himachal Pradesh,Tier 2
+15,Jaunpur,Nagaland,Tier 1
+16,Burhanpur,Assam,Tier 1
+17,Tadipatri,West Bengal,Tier 2
+18,Gangtok,Gujarat,Tier 2
+19,Ranchi,Sikkim,Tier 2
+20,Ramagundam,Assam,Tier 2
+21,Salem,Madhya Pradesh,Tier 2
+22,Malda,Rajasthan,Tier 1
+23,Ujjain,Kerala,Tier 2
+24,Bhagalpur,Sikkim,Tier 2
+25,Madurai,Punjab,Tier 2
+26,Deoghar,Telangana,Tier 3
+27,Ujjain,Manipur,Tier 1
+28,Gopalpur,Rajasthan,Tier 2
+29,Anantapur,Uttarakhand,Tier 2
+30,Berhampur,Uttarakhand,Tier 1
+31,Satna,Madhya Pradesh,Tier 2
+32,Amritsar,Gujarat,Tier 1
+33,Rajpur Sonarpur,Rajasthan,Tier 1
+34,Tenali,Rajasthan,Tier 3
+35,Asansol,Himachal Pradesh,Tier 3
+36,Shahjahanpur,Telangana,Tier 3
+37,Bhimavaram,Maharashtra,Tier 2
+38,Mirzapur,Haryana,Tier 1
+39,Danapur,Meghalaya,Tier 2
+40,Nashik,West Bengal,Tier 2
+41,Jamnagar,Rajasthan,Tier 1
+42,Bhusawal,Punjab,Tier 2
+43,Kharagpur,Madhya Pradesh,Tier 1
+44,Dehri,Himachal Pradesh,Tier 3
+45,Raipur,Sikkim,Tier 2
+46,Mau,Bihar,Tier 2
+47,Raebareli,Goa,Tier 2
+48,Delhi,Telangana,Tier 2
+49,Orai,Tripura,Tier 2
+50,Guna,Bihar,Tier 1

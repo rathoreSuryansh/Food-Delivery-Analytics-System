@@ -1,0 +1,1001 @@
+restaurant_id,name,cuisine_type,city_name,rating,total_orders,total_revenue
+3,"Rout, Taneja and Bhakta Restaurant",South Indian,Nagpur,3.59,92,321235.62
+62,Deo Inc Restaurant,North Indian,Nagpur,3.38,83,252900.21
+111,"Vala, Bandi and Parekh Restaurant",Healthy Food,Nagpur,3.85,113,349622.17
+193,Cheema and Sons Restaurant,South Indian,Nagpur,3.68,103,328214.44
+238,Sridhar LLC Restaurant,Desserts,Nagpur,3.31,96,367592.33
+249,Ramakrishnan LLC Restaurant,Fast Food,Nagpur,3.65,104,334780.54
+256,Kari-Bhargava Restaurant,Desserts,Nagpur,3.58,102,453940.63
+272,"Sant, Goel and Jayaraman Restaurant",South Indian,Nagpur,3.94,98,375022.5
+317,Mani Inc Restaurant,South Indian,Nagpur,3.9,89,241708.11
+335,"Ghose, Dubey and Dugar Restaurant",Beverages,Nagpur,3.64,93,225468.94
+341,Rama-Joshi Restaurant,Beverages,Nagpur,3.49,80,246789.66
+415,Saini LLC Restaurant,Fast Food,Nagpur,3.72,97,257183.38
+436,Batta Ltd Restaurant,North Indian,Nagpur,3.9,92,293908.19
+494,Modi-Sahni Restaurant,Desserts,Nagpur,3.46,103,360180.45
+559,"Purohit, Balasubramanian and Narain Restaurant",Healthy Food,Nagpur,3.44,89,294767.47
+569,Bal-Srinivas Restaurant,Italian,Nagpur,3.79,87,328430.97
+610,"Dewan, Konda and Natarajan Restaurant",Beverages,Nagpur,3.74,77,247155.7
+633,"Dar, Dugar and Dash Restaurant",Fast Food,Nagpur,3.66,106,342150.69
+637,Ravi-Mani Restaurant,Desserts,Nagpur,3.85,97,410800.86
+844,Ramesh-Bora Restaurant,South Indian,Nagpur,3.43,88,342203.97
+874,"Muni, Sanghvi and Mody Restaurant",Desserts,Nagpur,3.83,96,374497.9
+881,"Raghavan, Golla and Garg Restaurant",Healthy Food,Nagpur,3.69,92,329346.37
+902,Borra-Deshpande Restaurant,Desserts,Nagpur,3.63,92,305075.73
+915,"Arora, Wason and Sibal Restaurant",Desserts,Nagpur,3.79,94,319279.37
+938,Nadig and Sons Restaurant,Chinese,Nagpur,3.66,89,334637.57
+15,Kashyap-Thakkar Restaurant,South Indian,Sambalpur,3.83,93,337473.46
+49,Kar Group Restaurant,South Indian,Sambalpur,3.92,84,231266.88
+90,"Badal, Gill and Ramaswamy Restaurant",Chinese,Sambalpur,3.79,94,375156.34
+162,"Tella, Raghavan and Chokshi Restaurant",Chinese,Sambalpur,3.59,88,238659.24
+339,"Tailor, Brahmbhatt and Handa Restaurant",Fast Food,Sambalpur,3.63,104,471582.0
+413,Kade Group Restaurant,South Indian,Sambalpur,3.6,111,319016.77
+446,Vig-Modi Restaurant,Healthy Food,Sambalpur,3.54,87,262588.85
+455,Pall and Sons Restaurant,North Indian,Sambalpur,3.81,103,289393.78
+485,Sule LLC Restaurant,Fast Food,Sambalpur,4.0,103,338836.8
+612,Nori-Mahal Restaurant,Fast Food,Sambalpur,3.97,87,245621.5
+677,Bhat Group Restaurant,South Indian,Sambalpur,3.84,120,334774.62
+687,Ganesh-Pradhan Restaurant,Italian,Sambalpur,3.51,103,257864.83
+690,"Chakrabarti, Kurian and Mander Restaurant",Chinese,Sambalpur,3.75,86,270253.52
+767,"Raval, Oak and Sarraf Restaurant",Italian,Sambalpur,3.7,90,259606.89
+834,"Kalita, Sinha and Jha Restaurant",Desserts,Sambalpur,3.94,105,333186.21
+858,"Nagar, Chhabra and Sheth Restaurant",Fast Food,Sambalpur,3.5,94,351457.64
+882,"Wagle, Puri and Dhillon Restaurant",Italian,Sambalpur,3.64,105,307340.83
+944,Badal-Gandhi Restaurant,Chinese,Sambalpur,3.63,106,379386.24
+977,Nagarajan Group Restaurant,Desserts,Sambalpur,3.64,105,292435.49
+23,Wable-Bawa Restaurant,Italian,Kota,3.4,90,292487.01
+51,"Thakur, Parsa and Khatri Restaurant",South Indian,Kota,3.5,94,291369.68
+54,"Patla, Suresh and Badal Restaurant",Beverages,Kota,3.81,100,288470.3
+172,Arora-Sampath Restaurant,Italian,Kota,4.0,99,321355.74
+176,"Rattan, Tak and Randhawa Restaurant",Healthy Food,Kota,3.86,108,342876.35
+184,"Palla, Halder and Krishnan Restaurant",Healthy Food,Kota,3.51,90,273499.92
+336,Rattan-Narang Restaurant,Beverages,Kota,3.5,93,316824.76
+340,Mandal and Sons Restaurant,Chinese,Kota,3.7,100,323269.56
+366,"Sehgal, Kadakia and Nath Restaurant",Italian,Kota,3.77,113,375735.34
+424,"Mannan, Som and Prakash Restaurant",Desserts,Kota,3.98,110,350420.47
+447,"Balasubramanian, Banik and Kapadia Restaurant",Fast Food,Kota,3.76,95,222024.16
+448,"Borra, Bala and Chahal Restaurant",Desserts,Kota,3.82,109,357912.75
+454,Bhagat Group Restaurant,North Indian,Kota,3.69,84,269969.23
+489,Pant-Sen Restaurant,South Indian,Kota,3.8,97,325181.26
+699,Om PLC Restaurant,Fast Food,Kota,3.48,79,297795.63
+700,Madan-Dhillon Restaurant,North Indian,Kota,3.73,94,261940.08
+715,Sani Group Restaurant,Desserts,Kota,3.86,82,269763.98
+732,Keer-Sahota Restaurant,Healthy Food,Kota,3.52,90,273030.43
+765,"Hayre, Naik and Batra Restaurant",Desserts,Kota,3.41,78,278286.49
+771,Khalsa-Sawhney Restaurant,Italian,Kota,3.85,85,263334.01
+861,"Padmanabhan, Sami and Bobal Restaurant",Italian,Kota,3.86,95,313687.53
+44,Bal-Kumar Restaurant,Healthy Food,Gudivada,3.67,88,314154.99
+60,Handa-Morar Restaurant,Italian,Gudivada,3.61,94,343353.13
+68,Mukhopadhyay-Kalla Restaurant,South Indian,Gudivada,3.82,122,443493.37
+78,Bhardwaj Ltd Restaurant,Desserts,Gudivada,3.47,91,319569.66
+130,Pingle PLC Restaurant,South Indian,Gudivada,3.79,95,337513.74
+278,"Mallick, Wagle and Sura Restaurant",Healthy Food,Gudivada,3.79,96,278797.29
+320,"Dalal, Borra and Sagar Restaurant",North Indian,Gudivada,3.43,99,345877.39
+369,Doctor-Dugal Restaurant,North Indian,Gudivada,3.49,83,253235.48
+386,Bhatia and Sons Restaurant,Desserts,Gudivada,3.4,86,268403.01
+467,Chaudhary LLC Restaurant,Chinese,Gudivada,3.56,105,368443.83
+475,Anand and Sons Restaurant,North Indian,Gudivada,3.61,94,277281.3
+514,"Cheema, Varty and Mitra Restaurant",Fast Food,Gudivada,3.33,91,364542.41
+547,Pillai Ltd Restaurant,South Indian,Gudivada,3.71,91,311956.78
+554,Bhatt Inc Restaurant,Fast Food,Gudivada,3.79,95,325321.29
+723,"Mani, Vaidya and Bhalla Restaurant",Beverages,Gudivada,3.95,96,330290.38
+729,Kapadia-Tandon Restaurant,Chinese,Gudivada,3.37,94,284701.14
+766,Kapadia-Johal Restaurant,Healthy Food,Gudivada,3.76,104,351383.41
+799,Sen Group Restaurant,Beverages,Gudivada,3.65,99,299603.35
+819,"Madan, Sathe and Deo Restaurant",South Indian,Gudivada,3.75,86,281228.91
+867,"D’Alia, Purohit and Vohra Restaurant",South Indian,Gudivada,3.66,98,283664.03
+899,Mand-Bhatia Restaurant,North Indian,Gudivada,3.51,111,345970.57
+933,Prabhu-Chaudry Restaurant,North Indian,Gudivada,3.9,99,373413.29
+936,Rege-Sarraf Restaurant,Beverages,Gudivada,3.53,86,270199.36
+999,Singh-Varty Restaurant,Beverages,Gudivada,3.58,88,367755.87
+65,Patel-Chahal Restaurant,South Indian,Ludhiana,3.63,85,240586.89
+101,Lala-Chakrabarti Restaurant,Desserts,Ludhiana,3.89,93,320603.53
+154,"Lad, Manne and Bahl Restaurant",Italian,Ludhiana,3.75,105,330500.96
+195,"Sanghvi, Munshi and Loyal Restaurant",Fast Food,Ludhiana,3.64,85,283009.01
+210,Jhaveri-Nayak Restaurant,Chinese,Ludhiana,3.85,93,249767.47
+227,"Pandya, Hayre and Sundaram Restaurant",Fast Food,Ludhiana,3.61,91,315137.74
+248,Dhawan-Amble Restaurant,Beverages,Ludhiana,3.93,106,365323.16
+326,Rao-Deshmukh Restaurant,Beverages,Ludhiana,3.47,93,334644.8
+330,Bora LLC Restaurant,Beverages,Ludhiana,3.94,88,302282.57
+384,Raju LLC Restaurant,Desserts,Ludhiana,3.97,89,240560.3
+442,"Nath, Buch and Walla Restaurant",Chinese,Ludhiana,3.53,82,287522.76
+542,"Misra, Sarkar and Mand Restaurant",South Indian,Ludhiana,3.48,85,249423.11
+570,Nagy-Grover Restaurant,South Indian,Ludhiana,3.87,86,334166.42
+583,Buch-Handa Restaurant,Beverages,Ludhiana,3.64,107,400645.25
+604,Padmanabhan-Barman Restaurant,North Indian,Ludhiana,3.41,92,385684.59
+615,Wali-Parmar Restaurant,Fast Food,Ludhiana,3.84,86,289870.55
+617,"Rajagopal, Bhatt and Mahajan Restaurant",Chinese,Ludhiana,3.88,104,361509.63
+628,"Hayre, Natt and Sanghvi Restaurant",Beverages,Ludhiana,3.63,104,335131.21
+639,Buch Ltd Restaurant,Fast Food,Ludhiana,3.74,93,269807.26
+663,Kade PLC Restaurant,Chinese,Ludhiana,3.55,91,296153.36
+697,Baral-Warrior Restaurant,South Indian,Ludhiana,3.48,72,216743.62
+769,Jha-Vasa Restaurant,Italian,Ludhiana,3.83,89,259441.65
+873,Vyas and Sons Restaurant,Healthy Food,Ludhiana,3.78,99,364682.87
+925,Singh and Sons Restaurant,Chinese,Ludhiana,3.63,101,327452.82
+16,Thaman Ltd Restaurant,Healthy Food,Muzaffarpur,3.73,96,350749.2
+116,Thaman-Bajwa Restaurant,Fast Food,Muzaffarpur,3.42,71,286805.93
+205,Nath Ltd Restaurant,South Indian,Muzaffarpur,3.67,97,265741.5
+258,"Jhaveri, Bhattacharyya and Modi Restaurant",Fast Food,Muzaffarpur,3.64,102,364003.63
+285,Gour LLC Restaurant,Desserts,Muzaffarpur,3.96,102,362869.05
+297,Taneja LLC Restaurant,North Indian,Muzaffarpur,3.73,99,265439.26
+373,Talwar-Vora Restaurant,Healthy Food,Muzaffarpur,3.75,79,193574.55
+431,"Gola, Hora and Rau Restaurant",North Indian,Muzaffarpur,3.75,85,226603.93
+507,Chacko-Lanka Restaurant,Desserts,Muzaffarpur,3.91,87,276245.92
+632,"Baral, Mani and Natarajan Restaurant",North Indian,Muzaffarpur,3.67,96,248809.3
+801,Rajagopalan and Sons Restaurant,Chinese,Muzaffarpur,3.66,110,356714.57
+878,Mann PLC Restaurant,Beverages,Muzaffarpur,3.78,100,340822.35
+893,Amble LLC Restaurant,Italian,Muzaffarpur,3.85,99,276744.59
+36,Dey LLC Restaurant,Italian,Kishanganj,3.71,85,307560.7
+103,Sangha Inc Restaurant,Fast Food,Kishanganj,3.94,79,260864.43
+207,Manda-Dixit Restaurant,Desserts,Kishanganj,3.52,87,258061.14
+338,"Chaudhry, Vyas and Salvi Restaurant",Beverages,Kishanganj,3.21,88,341883.67
+362,"Kibe, Shere and Borde Restaurant",North Indian,Kishanganj,3.65,83,234278.64
+365,"Sastry, Kashyap and Chaudhuri Restaurant",Beverages,Kishanganj,3.29,96,407801.21
+367,Arya and Sons Restaurant,Desserts,Kishanganj,3.84,76,216070.69
+410,Setty-Palan Restaurant,Italian,Kishanganj,4.08,92,316949.33
+516,Mitter-Handa Restaurant,Healthy Food,Kishanganj,3.55,81,222730.63
+575,Kant-Chatterjee Restaurant,North Indian,Kishanganj,3.88,74,214310.22
+629,"Mishra, Ramakrishnan and Mitter Restaurant",Beverages,Kishanganj,3.73,100,249562.07
+659,Sant-Mammen Restaurant,Chinese,Kishanganj,3.48,74,260987.7
+674,Chada Inc Restaurant,Healthy Food,Kishanganj,3.78,110,303547.24
+740,"Jhaveri, Soman and Ganesh Restaurant",South Indian,Kishanganj,3.82,99,265334.86
+791,Biswas-Deshpande Restaurant,North Indian,Kishanganj,3.93,93,289623.69
+919,Madan-Wali Restaurant,Italian,Kishanganj,3.47,80,287378.83
+63,Guha-Barad Restaurant,Fast Food,Muzaffarnagar,3.66,90,261061.73
+77,Jain Inc Restaurant,North Indian,Muzaffarnagar,3.18,92,378428.11
+114,Ramakrishnan-Krishnamurthy Restaurant,Fast Food,Muzaffarnagar,3.74,107,305524.98
+142,"Lall, Pandey and Gour Restaurant",North Indian,Muzaffarnagar,3.8,104,258425.36
+157,Chand-Krish Restaurant,Healthy Food,Muzaffarnagar,3.68,90,372850.97
+186,"Sharaf, Chakraborty and Dada Restaurant",South Indian,Muzaffarnagar,3.64,84,360285.82
+290,Bobal-Sandal Restaurant,Italian,Muzaffarnagar,3.23,82,249673.1
+306,Nath-Bora Restaurant,Italian,Muzaffarnagar,3.65,102,326567.99
+351,Kaur-Bir Restaurant,Beverages,Muzaffarnagar,3.97,92,371490.5
+395,"Madan, Devi and Jhaveri Restaurant",Beverages,Muzaffarnagar,3.75,104,337329.8
+407,Loyal LLC Restaurant,Fast Food,Muzaffarnagar,4.0,96,319913.52
+416,Gulati Ltd Restaurant,North Indian,Muzaffarnagar,3.57,91,344128.2
+422,Sathe-Srinivasan Restaurant,South Indian,Muzaffarnagar,4.09,107,333369.83
+479,"Som, Mallick and Ranganathan Restaurant",Italian,Muzaffarnagar,3.83,88,310926.74
+574,Malhotra-Dugal Restaurant,South Indian,Muzaffarnagar,3.66,111,303857.3
+622,Tak-Choudhury Restaurant,Fast Food,Muzaffarnagar,3.59,99,398207.02
+657,Kapur-Aurora Restaurant,Chinese,Muzaffarnagar,3.58,90,252594.32
+675,Soni-Pandey Restaurant,Italian,Muzaffarnagar,3.61,99,315819.94
+770,Kata-Kala Restaurant,South Indian,Muzaffarnagar,3.61,101,269601.11
+773,Kar-Lala Restaurant,Desserts,Muzaffarnagar,3.82,92,350849.03
+800,Kalita Ltd Restaurant,North Indian,Muzaffarnagar,3.91,100,350371.51
+955,"Yohannan, Jain and Purohit Restaurant",Italian,Muzaffarnagar,3.55,91,263057.46
+990,Suri Inc Restaurant,Desserts,Muzaffarnagar,3.45,97,363983.77
+994,Rajagopalan PLC Restaurant,Chinese,Muzaffarnagar,3.62,86,224705.33
+25,"Basu, More and Kulkarni Restaurant",Beverages,Chennai,3.83,73,285300.93
+88,Dara-Tata Restaurant,Chinese,Chennai,3.64,96,292465.25
+144,Dhar-Gera Restaurant,Beverages,Chennai,3.58,84,340299.78
+217,"Oommen, Ram and Madan Restaurant",North Indian,Chennai,3.4,106,306360.8
+226,Ravi-Gulati Restaurant,South Indian,Chennai,3.64,95,296570.3
+233,Dhingra-Bhatti Restaurant,Fast Food,Chennai,3.57,86,212988.71
+237,Kapur Group Restaurant,Desserts,Chennai,4.03,105,377406.02
+270,Das LLC Restaurant,Desserts,Chennai,3.69,81,244206.62
+312,"Raj, Ramesh and Gokhale Restaurant",North Indian,Chennai,3.6,94,288620.49
+371,Keer and Sons Restaurant,Healthy Food,Chennai,3.48,95,303782.99
+478,Kala Inc Restaurant,Healthy Food,Chennai,3.57,86,258676.18
+511,Nayak-Buch Restaurant,Fast Food,Chennai,3.65,91,349572.12
+536,Ganesh-Babu Restaurant,Chinese,Chennai,3.77,100,278234.35
+606,Dey and Sons Restaurant,Chinese,Chennai,3.68,99,306334.17
+823,Palla-Gulati Restaurant,Italian,Chennai,3.83,96,328659.19
+857,Varughese-Balakrishnan Restaurant,South Indian,Chennai,3.63,95,306874.85
+918,"Raval, Rajagopalan and Kala Restaurant",Beverages,Chennai,3.72,96,336773.37
+921,Mann Inc Restaurant,Healthy Food,Chennai,3.68,87,261037.08
+924,"Bedi, Vala and Gupta Restaurant",Fast Food,Chennai,4.04,110,387327.08
+967,"Soni, Warrior and Gandhi Restaurant",Fast Food,Chennai,3.76,75,262344.1
+983,Kashyap PLC Restaurant,South Indian,Chennai,3.44,95,279159.34
+1000,"Naik, Chander and Patil Restaurant",Healthy Food,Chennai,3.73,106,352018.23
+57,Kapur LLC Restaurant,South Indian,Bhusawal,3.56,106,335259.84
+81,Sandal-Chahal Restaurant,Fast Food,Bhusawal,3.61,91,251356.71
+110,Seshadri PLC Restaurant,Beverages,Bhusawal,3.78,96,308007.58
+139,Srinivasan-Devi Restaurant,North Indian,Bhusawal,3.76,93,364592.1
+158,Palla-Hayer Restaurant,South Indian,Bhusawal,3.85,81,254398.55
+197,Chaudhari-Dass Restaurant,South Indian,Bhusawal,3.92,81,204849.63
+222,"Sundaram, Karnik and Gara Restaurant",Chinese,Bhusawal,3.81,106,426308.45
+353,"Edwin, Sahota and Kamdar Restaurant",North Indian,Bhusawal,3.69,89,323924.44
+394,"Kunda, Ganesan and Lanka Restaurant",Italian,Bhusawal,3.39,79,259139.09
+443,"Dhaliwal, Kade and Dass Restaurant",South Indian,Bhusawal,3.95,92,339171.84
+676,"Bhattacharyya, Amble and Dube Restaurant",Italian,Bhusawal,3.6,91,303505.46
+739,Hayer-Karpe Restaurant,North Indian,Bhusawal,3.57,89,260300.41
+843,Batta-Dara Restaurant,Healthy Food,Bhusawal,3.74,91,219968.27
+848,Munshi Ltd Restaurant,North Indian,Bhusawal,3.74,79,276308.92
+852,Bhatia LLC Restaurant,Italian,Bhusawal,3.68,97,294769.62
+871,"Madan, Kulkarni and Ramakrishnan Restaurant",Chinese,Bhusawal,3.65,103,362653.97
+900,Jaggi Group Restaurant,Italian,Bhusawal,3.41,80,294299.8
+992,Khurana Group Restaurant,South Indian,Bhusawal,3.56,100,358143.25
+995,"Maharaj, Babu and Dara Restaurant",Italian,Bhusawal,3.71,83,325485.27
+48,Trivedi-Nanda Restaurant,Fast Food,Bhatpara,3.89,96,289864.75
+64,Dash and Sons Restaurant,Healthy Food,Bhatpara,3.84,105,408387.86
+153,"Rai, Chopra and Mohanty Restaurant",Desserts,Bhatpara,3.69,93,276248.69
+181,"Kala, Ahluwalia and Dugar Restaurant",Desserts,Bhatpara,4.21,92,303356.48
+202,"Sem, Sathe and Saha Restaurant",Italian,Bhatpara,3.63,97,249533.85
+261,"Kala, Dhawan and Barad Restaurant",South Indian,Bhatpara,3.61,95,370234.94
+318,Borde-Kala Restaurant,South Indian,Bhatpara,3.55,89,328130.68
+323,Oommen LLC Restaurant,Healthy Food,Bhatpara,3.56,87,183929.73
+380,"Manda, Ranganathan and Manda Restaurant",South Indian,Bhatpara,3.29,90,250558.85
+468,Krishna-Chandran Restaurant,Desserts,Bhatpara,3.33,87,314801.05
+474,Nigam-Kohli Restaurant,Fast Food,Bhatpara,3.9,92,398660.06
+512,"Chopra, Sawhney and Menon Restaurant",North Indian,Bhatpara,3.56,98,305856.69
+531,Bhattacharyya-Uppal Restaurant,South Indian,Bhatpara,3.58,90,357074.2
+535,"Loke, Bawa and Ben Restaurant",Desserts,Bhatpara,3.74,106,413129.17
+662,Bail-Mutti Restaurant,Italian,Bhatpara,3.85,100,330396.15
+728,Madan-Hegde Restaurant,Beverages,Bhatpara,3.57,99,310793.79
+747,"Muni, Chandran and Babu Restaurant",South Indian,Bhatpara,3.97,87,272555.62
+762,Tata-Lala Restaurant,Desserts,Bhatpara,3.66,81,287647.32
+784,Bera PLC Restaurant,Beverages,Bhatpara,3.76,92,292954.38
+971,Kumer Inc Restaurant,South Indian,Bhatpara,3.6,106,380511.64
+997,Kaur Group Restaurant,South Indian,Bhatpara,3.73,82,249077.79
+9,Ratta LLC Restaurant,Italian,Kota,3.65,102,317403.8
+28,Puri-Handa Restaurant,Beverages,Kota,3.96,104,339926.79
+42,Banik Inc Restaurant,South Indian,Kota,3.51,108,351409.01
+53,Sharaf-Raj Restaurant,South Indian,Kota,3.48,104,363576.25
+69,Bassi LLC Restaurant,Beverages,Kota,3.69,113,455374.86
+93,Padmanabhan-Rege Restaurant,South Indian,Kota,3.53,98,315164.45
+243,Mann and Sons Restaurant,South Indian,Kota,3.68,87,364162.43
+315,Konda Inc Restaurant,Beverages,Kota,3.54,82,291841.92
+388,Bajaj-Som Restaurant,Fast Food,Kota,3.7,95,314144.71
+400,Bhardwaj Ltd Restaurant,Healthy Food,Kota,3.67,95,240196.63
+449,Bhat PLC Restaurant,Fast Food,Kota,3.78,86,316532.72
+502,Deep-Mitra Restaurant,Healthy Food,Kota,3.9,87,281235.27
+538,"Chand, Dasgupta and Walla Restaurant",Fast Food,Kota,3.59,78,210434.64
+571,Nori Group Restaurant,Italian,Kota,3.49,97,354321.73
+656,Venkataraman PLC Restaurant,Beverages,Kota,3.76,86,243285.41
+703,"Acharya, Dora and Mahajan Restaurant",Desserts,Kota,3.65,86,317174.14
+718,Jain Inc Restaurant,Italian,Kota,3.76,95,327372.72
+752,"Dhawan, Choudhry and Vaidya Restaurant",Chinese,Kota,3.83,117,434777.81
+798,Baria-Deo Restaurant,Italian,Kota,3.5,78,182331.41
+822,"Toor, Doshi and Dua Restaurant",Healthy Food,Kota,3.75,115,388207.4
+888,"Bahri, Chaudhry and Mohanty Restaurant",Desserts,Kota,3.66,70,214107.07
+907,Kumer Ltd Restaurant,Healthy Food,Kota,3.82,101,363080.93
+34,Sur LLC Restaurant,Healthy Food,Jalandhar,3.8,89,274219.06
+131,"Dixit, Raj and Kumar Restaurant",North Indian,Jalandhar,3.52,112,337102.96
+138,Choudhary Inc Restaurant,South Indian,Jalandhar,3.48,93,323717.3
+163,Arya PLC Restaurant,Beverages,Jalandhar,4.0,88,236243.0
+170,Setty and Sons Restaurant,South Indian,Jalandhar,3.66,97,297273.02
+302,Mall and Sons Restaurant,Fast Food,Jalandhar,3.64,103,327950.04
+352,Salvi-Sengupta Restaurant,South Indian,Jalandhar,3.69,96,334501.27
+541,Trivedi Inc Restaurant,South Indian,Jalandhar,3.55,100,294421.09
+596,"Rastogi, Patel and Kashyap Restaurant",Beverages,Jalandhar,3.83,86,253771.86
+854,"Dar, Goda and Oak Restaurant",North Indian,Jalandhar,3.8,93,275777.02
+863,Varghese LLC Restaurant,Chinese,Jalandhar,4.03,103,393932.79
+21,Dhawan Inc Restaurant,North Indian,Mahbubnagar,3.97,75,288680.25
+255,"Subramaniam, Edwin and Datta Restaurant",Fast Food,Mahbubnagar,3.68,104,374525.17
+319,Halder Inc Restaurant,North Indian,Mahbubnagar,3.75,89,264079.32
+329,Bail-Kaul Restaurant,Healthy Food,Mahbubnagar,3.73,109,381402.68
+434,Krishnamurthy-Gopal Restaurant,Fast Food,Mahbubnagar,3.96,101,339003.27
+678,Madan Inc Restaurant,North Indian,Mahbubnagar,3.64,95,267428.23
+680,Wagle Inc Restaurant,Fast Food,Mahbubnagar,3.27,107,317162.13
+683,Anne-Mukherjee Restaurant,Beverages,Mahbubnagar,3.97,72,147145.75
+788,Bath Group Restaurant,Italian,Mahbubnagar,3.57,78,216617.12
+804,"Shetty, Yohannan and Mutti Restaurant",Italian,Mahbubnagar,3.5,92,314615.8
+830,"Kalla, Bains and Sura Restaurant",Fast Food,Mahbubnagar,3.42,99,228758.21
+837,Barad-Verma Restaurant,South Indian,Mahbubnagar,3.94,90,280328.22
+951,Bail-Shah Restaurant,Beverages,Mahbubnagar,3.77,82,258169.05
+39,Joshi PLC Restaurant,Healthy Food,Jaunpur,3.71,92,371598.94
+119,"Chaudhry, Mohanty and Desai Restaurant",Italian,Jaunpur,3.72,90,315978.96
+137,Sant-Om Restaurant,North Indian,Jaunpur,3.39,93,308927.34
+196,"Borde, Nori and Puri Restaurant",Fast Food,Jaunpur,3.63,80,237637.37
+215,Toor Ltd Restaurant,Desserts,Jaunpur,3.59,89,297478.41
+228,Gulati-Ray Restaurant,South Indian,Jaunpur,3.72,94,309139.01
+230,Gola Ltd Restaurant,Healthy Food,Jaunpur,3.44,91,236206.6
+267,"Mahajan, Divan and Sidhu Restaurant",Healthy Food,Jaunpur,3.58,83,234264.25
+268,"Jani, Lata and Kala Restaurant",Healthy Food,Jaunpur,3.51,113,341146.65
+283,Merchant Group Restaurant,North Indian,Jaunpur,3.9,93,321931.1
+370,Uppal-Prabhakar Restaurant,Chinese,Jaunpur,3.69,86,230796.15
+450,Krishnan-Subramaniam Restaurant,Beverages,Jaunpur,3.79,97,267751.87
+452,Subramaniam LLC Restaurant,South Indian,Jaunpur,3.9,79,278161.46
+552,"Ganguly, Pillay and Kapoor Restaurant",Healthy Food,Jaunpur,3.63,93,251079.62
+566,Sharma-Biswas Restaurant,Fast Food,Jaunpur,3.79,90,307185.85
+581,Sarin-Sant Restaurant,Beverages,Jaunpur,3.5,107,316331.95
+776,Nadkarni Group Restaurant,Chinese,Jaunpur,3.89,93,278666.7
+818,Balan PLC Restaurant,Italian,Jaunpur,3.74,93,277484.63
+939,Pant LLC Restaurant,Healthy Food,Jaunpur,3.61,90,313625.85
+941,Nayak-Jhaveri Restaurant,Healthy Food,Jaunpur,3.82,90,337376.25
+979,Dara-Bawa Restaurant,Desserts,Jaunpur,3.8,104,341014.12
+17,"Sandhu, Prakash and Sangha Restaurant",Healthy Food,Burhanpur,3.62,96,317389.38
+31,"Shan, Badami and Tailor Restaurant",Chinese,Burhanpur,3.89,110,312618.92
+45,Saraf-Palla Restaurant,South Indian,Burhanpur,3.7,106,304662.87
+84,Bhasin Inc Restaurant,Healthy Food,Burhanpur,3.59,99,336619.35
+284,Nanda-Vaidya Restaurant,Desserts,Burhanpur,3.44,86,279271.08
+332,Sura Inc Restaurant,North Indian,Burhanpur,3.75,83,269501.9
+363,Shetty-Pradhan Restaurant,Chinese,Burhanpur,3.68,91,240173.83
+377,Sahni Group Restaurant,Chinese,Burhanpur,3.44,88,261691.16
+498,Sanghvi-Bora Restaurant,Fast Food,Burhanpur,3.89,93,352298.82
+692,Deo PLC Restaurant,South Indian,Burhanpur,3.65,103,319921.68
+795,Dasgupta-Nayar Restaurant,Italian,Burhanpur,3.67,96,257512.42
+886,"Chahal, Minhas and Pal Restaurant",Fast Food,Burhanpur,3.45,79,301818.77
+916,Golla-Kothari Restaurant,Healthy Food,Burhanpur,3.31,105,312661.58
+927,Kale Inc Restaurant,South Indian,Burhanpur,3.62,100,382391.23
+935,Warrior-Ganesan Restaurant,Italian,Burhanpur,3.7,118,380399.8
+5,Pathak and Sons Restaurant,Desserts,Tadipatri,3.55,104,301084.09
+85,"Jhaveri, Dave and Viswanathan Restaurant",Healthy Food,Tadipatri,3.74,108,263909.55
+104,"Iyer, Setty and Dhar Restaurant",Fast Food,Tadipatri,3.79,86,305086.87
+109,Yogi Ltd Restaurant,North Indian,Tadipatri,3.76,91,249639.25
+260,Mannan-Deep Restaurant,Beverages,Tadipatri,3.68,106,367549.2
+301,Rattan-Sharma Restaurant,Chinese,Tadipatri,3.56,110,363341.75
+364,"Lad, Raman and Misra Restaurant",Healthy Food,Tadipatri,3.4,82,248028.24
+387,"Ben, Gole and Sabharwal Restaurant",Fast Food,Tadipatri,3.73,110,426700.35
+392,"Halder, Saxena and Saxena Restaurant",Beverages,Tadipatri,3.78,94,258180.27
+403,"Dhar, Grewal and Om Restaurant",Healthy Food,Tadipatri,3.73,99,314039.26
+488,Sidhu-Keer Restaurant,South Indian,Tadipatri,4.05,103,250756.46
+496,Bali-Patil Restaurant,Beverages,Tadipatri,3.53,93,286445.61
+515,Patla Inc Restaurant,Desserts,Tadipatri,3.76,95,276364.29
+519,Saraf PLC Restaurant,North Indian,Tadipatri,3.85,85,286416.52
+540,Bose PLC Restaurant,Healthy Food,Tadipatri,3.59,88,285520.28
+577,"Batra, Mody and Nazareth Restaurant",Beverages,Tadipatri,3.49,92,325407.28
+650,Mutti Group Restaurant,Desserts,Tadipatri,4.0,104,320618.43
+660,Ghose-Kannan Restaurant,Beverages,Tadipatri,3.96,82,224682.23
+778,Shenoy PLC Restaurant,Desserts,Tadipatri,3.57,87,320367.93
+820,Comar and Sons Restaurant,Italian,Tadipatri,3.52,93,417536.38
+836,Sandal-Upadhyay Restaurant,Desserts,Tadipatri,3.93,100,270211.79
+898,Chandra-Batta Restaurant,Fast Food,Tadipatri,3.23,81,226187.25
+908,Bala and Sons Restaurant,Italian,Tadipatri,3.78,86,296472.77
+912,Dube LLC Restaurant,Fast Food,Tadipatri,3.69,99,398204.22
+12,Bajaj-Datta Restaurant,Chinese,Gangtok,3.35,85,273223.73
+24,"Nadig, Kumer and Mahajan Restaurant",North Indian,Gangtok,3.5,106,323731.65
+76,Tiwari LLC Restaurant,Healthy Food,Gangtok,3.55,104,301967.74
+146,"Virk, Peri and Srivastava Restaurant",Desserts,Gangtok,3.83,121,391717.1
+156,"Bali, Magar and Chandran Restaurant",Beverages,Gangtok,3.78,109,300169.75
+187,"Varkey, Gade and Chana Restaurant",Healthy Food,Gangtok,3.44,97,292244.84
+216,Chaudhry-Kakar Restaurant,North Indian,Gangtok,3.75,116,330387.93
+293,Mann Inc Restaurant,Healthy Food,Gangtok,3.56,87,259648.27
+421,Raval LLC Restaurant,North Indian,Gangtok,3.78,102,385167.86
+441,"Wali, Nagarajan and Dass Restaurant",North Indian,Gangtok,3.71,96,325163.88
+521,"Venkataraman, Chacko and Varty Restaurant",South Indian,Gangtok,3.69,94,316163.31
+525,Raman Group Restaurant,North Indian,Gangtok,3.68,85,286457.5
+527,Kale LLC Restaurant,Chinese,Gangtok,3.86,99,285636.98
+626,Mann-Prabhu Restaurant,North Indian,Gangtok,3.69,79,275020.56
+649,Mani LLC Restaurant,Italian,Gangtok,3.77,111,359274.3
+802,"Shere, Manda and Virk Restaurant",Beverages,Gangtok,3.81,116,465138.23
+849,Nayak and Sons Restaurant,North Indian,Gangtok,3.77,100,250726.31
+876,Chakraborty PLC Restaurant,Beverages,Gangtok,3.74,79,247861.06
+950,Agate-Agarwal Restaurant,Chinese,Gangtok,3.64,102,323262.43
+965,Raman and Sons Restaurant,Beverages,Gangtok,3.47,98,294327.48
+975,"Chauhan, Buch and Samra Restaurant",Beverages,Gangtok,3.38,100,319976.77
+7,Sidhu and Sons Restaurant,Chinese,Ranchi,3.6,120,397502.92
+10,Gandhi-Johal Restaurant,South Indian,Ranchi,3.35,105,380125.39
+91,"Basak, Bhakta and Buch Restaurant",North Indian,Ranchi,3.91,110,242376.56
+113,"Sha, Krishnamurthy and Chadha Restaurant",Beverages,Ranchi,4.24,91,274669.79
+175,Balakrishnan Group Restaurant,South Indian,Ranchi,3.58,105,275590.47
+189,"Dewan, Sharaf and Gandhi Restaurant",Italian,Ranchi,3.65,95,293032.21
+253,"Srinivas, Vaidya and Balakrishnan Restaurant",Chinese,Ranchi,4.03,86,234963.82
+344,Chacko-Badal Restaurant,Fast Food,Ranchi,3.88,89,275391.98
+409,"Raju, Khatri and Deo Restaurant",North Indian,Ranchi,3.69,107,426741.96
+466,Tella Ltd Restaurant,Chinese,Ranchi,3.7,105,417212.49
+482,"Venkataraman, Mittal and Ratti Restaurant",Beverages,Ranchi,3.73,78,206794.77
+534,"De, Dani and Wable Restaurant",Chinese,Ranchi,3.53,81,256157.35
+565,Warrior Inc Restaurant,Chinese,Ranchi,3.51,101,312482.28
+717,Sehgal-Prakash Restaurant,Chinese,Ranchi,3.7,90,271248.97
+719,"Rama, Hayre and Kulkarni Restaurant",Fast Food,Ranchi,3.97,91,272378.75
+726,"Kapoor, Kade and Dhawan Restaurant",Fast Food,Ranchi,3.68,84,266423.81
+745,Banik PLC Restaurant,South Indian,Ranchi,4.02,114,231433.93
+746,"Rana, Bal and Chaudhary Restaurant",North Indian,Ranchi,3.45,94,328398.01
+892,Sem PLC Restaurant,Beverages,Ranchi,3.8,87,208056.27
+926,Khalsa-Prabhakar Restaurant,Desserts,Ranchi,3.6,101,351310.36
+52,Ben-Shankar Restaurant,Fast Food,Ramagundam,3.69,93,364299.15
+59,Balay-Nanda Restaurant,Beverages,Ramagundam,3.87,102,332487.69
+61,Chand LLC Restaurant,Chinese,Ramagundam,3.66,98,294973.31
+100,Batta-Iyengar Restaurant,South Indian,Ramagundam,3.83,88,263960.27
+262,Kara LLC Restaurant,Fast Food,Ramagundam,3.68,95,318527.45
+279,Bhatti PLC Restaurant,Chinese,Ramagundam,3.68,84,270822.72
+287,Naidu-Lala Restaurant,South Indian,Ramagundam,3.88,109,386106.73
+348,Bumb PLC Restaurant,Chinese,Ramagundam,3.58,98,290588.37
+401,Mital-Devan Restaurant,Beverages,Ramagundam,3.64,77,241176.32
+432,Hegde-Bera Restaurant,South Indian,Ramagundam,3.35,89,354763.43
+510,"Barad, Shere and Dey Restaurant",South Indian,Ramagundam,3.3,108,317643.47
+601,Parmer Inc Restaurant,North Indian,Ramagundam,3.82,93,254497.67
+640,Bansal-Kuruvilla Restaurant,Italian,Ramagundam,3.63,100,324915.4
+711,"Sarkar, Kibe and Narasimhan Restaurant",Fast Food,Ramagundam,3.88,106,332368.84
+750,Halder-Bains Restaurant,North Indian,Ramagundam,3.73,93,343757.55
+796,Sama PLC Restaurant,South Indian,Ramagundam,4.02,97,279567.72
+817,Khare LLC Restaurant,Italian,Ramagundam,3.77,105,272447.84
+41,"Vasa, Bedi and Chhabra Restaurant",Beverages,Salem,3.78,97,218881.76
+82,"Radhakrishnan, Hegde and Kulkarni Restaurant",Italian,Salem,3.62,103,272253.8
+115,Nayar Inc Restaurant,Fast Food,Salem,3.31,88,288304.67
+124,"Madan, Bhatnagar and Roy Restaurant",Fast Food,Salem,3.38,111,440205.77
+125,"Sridhar, Mitra and Nagar Restaurant",Desserts,Salem,3.64,103,362070.73
+150,Shere-Sidhu Restaurant,Italian,Salem,3.86,93,220292.01
+198,Sodhi Inc Restaurant,Fast Food,Salem,3.75,104,352183.03
+265,"Patla, Gaba and Bir Restaurant",Chinese,Salem,4.15,102,401667.63
+277,Sha-Dalal Restaurant,Beverages,Salem,3.94,94,337349.85
+311,"Narula, Verma and Doshi Restaurant",Chinese,Salem,3.65,77,253282.99
+437,Mani-Varty Restaurant,North Indian,Salem,3.7,89,227426.58
+546,Bhandari-Borah Restaurant,Desserts,Salem,3.47,87,201755.31
+579,Savant and Sons Restaurant,North Indian,Salem,3.96,79,289615.05
+623,Dua Group Restaurant,North Indian,Salem,3.72,107,349363.64
+655,Bail Group Restaurant,Italian,Salem,3.87,101,340510.81
+691,"Chana, Toor and Bal Restaurant",Italian,Salem,3.69,114,312758.32
+731,"Venkatesh, Badal and Deol Restaurant",Chinese,Salem,3.84,74,296250.92
+741,Kanda-Vaidya Restaurant,North Indian,Salem,3.87,107,356020.55
+764,"Vasa, Subramaniam and Muni Restaurant",Fast Food,Salem,3.81,87,216855.84
+775,"Dube, Palla and Chopra Restaurant",Italian,Salem,3.67,118,430443.54
+811,Lad-Kothari Restaurant,South Indian,Salem,3.79,83,230884.26
+894,Choudhury-Issac Restaurant,Healthy Food,Salem,3.86,91,321357.36
+959,"Comar, Sengupta and Wagle Restaurant",Chinese,Salem,3.41,95,326550.95
+981,Kaur PLC Restaurant,North Indian,Salem,3.57,83,298627.16
+11,"Bansal, Hegde and Murthy Restaurant",Healthy Food,Malda,3.54,102,333820.45
+200,Nadkarni-Balasubramanian Restaurant,Fast Food,Malda,3.76,100,326386.14
+307,Dutta-Kade Restaurant,Chinese,Malda,3.53,94,283393.19
+308,"Kaur, Rama and Nagy Restaurant",Desserts,Malda,3.72,102,332126.54
+337,Joshi Inc Restaurant,Healthy Food,Malda,3.69,98,306177.21
+358,Hayer Group Restaurant,North Indian,Malda,3.53,93,291474.91
+382,"Saran, Mittal and Wali Restaurant",Chinese,Malda,3.76,100,328468.25
+459,Sinha-Natarajan Restaurant,Beverages,Malda,3.78,97,340136.53
+508,Butala-Chahal Restaurant,Fast Food,Malda,3.76,103,318851.03
+549,"Agrawal, Wali and Dhawan Restaurant",Italian,Malda,3.56,87,398478.82
+586,Goyal-Dhar Restaurant,South Indian,Malda,3.32,97,277038.74
+607,Atwal-Rout Restaurant,Fast Food,Malda,3.71,107,431448.68
+646,Balasubramanian LLC Restaurant,South Indian,Malda,3.52,74,290338.07
+669,Patil and Sons Restaurant,Italian,Malda,3.77,97,313563.31
+736,Goswami PLC Restaurant,Desserts,Malda,3.44,103,266145.31
+785,"Saini, Master and Hari Restaurant",Italian,Malda,3.41,109,294241.66
+814,Varma-Naidu Restaurant,Italian,Malda,3.88,104,278560.8
+821,Ganesan-Gala Restaurant,Beverages,Malda,3.82,111,413470.02
+862,Gade-Sundaram Restaurant,Fast Food,Malda,3.56,74,282859.3
+869,Shankar Group Restaurant,Beverages,Malda,3.5,90,317735.54
+945,"Barman, Rattan and Bera Restaurant",Desserts,Malda,3.86,91,245902.13
+961,Vasa Group Restaurant,Healthy Food,Malda,3.73,92,328101.3
+974,Vora-Tailor Restaurant,Desserts,Malda,3.83,97,331512.34
+986,Sachdev Group Restaurant,Beverages,Malda,3.6,110,401010.26
+998,"Kapadia, Sarkar and Saini Restaurant",Chinese,Malda,3.64,102,299078.07
+67,Bhat LLC Restaurant,Italian,Ujjain,3.56,107,308293.13
+70,"Kala, Gokhale and Saran Restaurant",Italian,Ujjain,3.93,101,315520.39
+80,Suresh Ltd Restaurant,Desserts,Ujjain,3.56,102,314552.05
+220,Dua-Vyas Restaurant,Beverages,Ujjain,3.71,99,304708.86
+221,Balay-Bhatia Restaurant,Fast Food,Ujjain,3.7,118,324952.7
+235,Sridhar Group Restaurant,North Indian,Ujjain,3.71,91,324795.47
+343,Agrawal-Zacharia Restaurant,Healthy Food,Ujjain,3.77,84,240351.18
+417,Behl-Pal Restaurant,Italian,Ujjain,3.7,98,305436.26
+654,Barman PLC Restaurant,Desserts,Ujjain,3.87,91,262790.82
+735,Prakash Inc Restaurant,North Indian,Ujjain,3.55,75,194626.7
+748,Ratti-Banerjee Restaurant,Beverages,Ujjain,3.59,103,365116.98
+807,Taneja-Tiwari Restaurant,Beverages,Ujjain,4.03,76,160679.04
+838,"Kibe, Sunder and Prakash Restaurant",Chinese,Ujjain,3.68,93,314846.58
+846,Kata-Randhawa Restaurant,Beverages,Ujjain,3.49,88,282142.09
+875,Sheth-Iyer Restaurant,Italian,Ujjain,3.9,96,261009.03
+889,Patla Inc Restaurant,Chinese,Ujjain,3.46,104,410310.52
+980,Gaba LLC Restaurant,Healthy Food,Ujjain,3.83,101,295622.6
+83,Grover PLC Restaurant,Desserts,Bhagalpur,3.8,92,280111.7
+97,"Reddy, Vasa and Biswas Restaurant",Healthy Food,Bhagalpur,3.62,76,241527.2
+166,"Seth, Konda and Chawla Restaurant",Beverages,Bhagalpur,3.67,79,274478.93
+234,Dutta Inc Restaurant,Fast Food,Bhagalpur,3.64,81,242249.32
+281,Sibal LLC Restaurant,Chinese,Bhagalpur,3.74,94,261578.47
+292,Kibe PLC Restaurant,Fast Food,Bhagalpur,3.5,93,320027.6
+379,"Minhas, Patla and Gulati Restaurant",Italian,Bhagalpur,3.72,105,298065.73
+391,Bora-Kala Restaurant,Beverages,Bhagalpur,3.75,79,220108.57
+460,Mammen-Bail Restaurant,North Indian,Bhagalpur,3.79,89,294037.98
+537,Raghavan LLC Restaurant,Beverages,Bhagalpur,4.09,101,337104.97
+558,Prakash and Sons Restaurant,North Indian,Bhagalpur,3.73,103,307692.22
+619,"Kaur, Gulati and Wali Restaurant",Healthy Food,Bhagalpur,3.6,102,301471.92
+624,Seshadri and Sons Restaurant,Beverages,Bhagalpur,3.37,101,404864.07
+684,"Chanda, Batra and Swaminathan Restaurant",North Indian,Bhagalpur,3.67,107,396253.67
+713,"Chada, Kari and Korpal Restaurant",Beverages,Bhagalpur,3.56,92,264954.61
+786,Bajaj Ltd Restaurant,Desserts,Bhagalpur,3.88,99,345128.76
+903,Menon Inc Restaurant,South Indian,Bhagalpur,3.58,105,292477.31
+905,Deo Ltd Restaurant,Desserts,Bhagalpur,3.79,81,214798.32
+928,"Borra, Parekh and Batta Restaurant",Healthy Food,Bhagalpur,3.84,94,277087.22
+932,"Nagi, Atwal and Roy Restaurant",Fast Food,Bhagalpur,3.25,86,273637.73
+108,Keer-Khatri Restaurant,Fast Food,Madurai,3.82,98,354883.88
+147,Bhat Ltd Restaurant,Italian,Madurai,3.94,112,328069.28
+169,Dhar-Ramesh Restaurant,Beverages,Madurai,3.56,88,186836.79
+174,Malhotra-Murthy Restaurant,Healthy Food,Madurai,3.55,106,342482.31
+191,"Sankaran, Bhavsar and Sankaran Restaurant",South Indian,Madurai,3.46,99,394774.13
+223,Ratta LLC Restaurant,North Indian,Madurai,3.66,98,337269.55
+350,Bahl-Warrior Restaurant,North Indian,Madurai,3.84,117,366039.26
+428,Maharaj PLC Restaurant,Chinese,Madurai,3.91,96,379185.27
+461,Sahota-Ravel Restaurant,Beverages,Madurai,3.64,104,443258.34
+517,"Salvi, Prasad and Kurian Restaurant",Desserts,Madurai,3.58,102,231479.37
+592,"Mangat, Hora and Balakrishnan Restaurant",Beverages,Madurai,3.59,103,306015.9
+600,Baria-Goda Restaurant,Healthy Food,Madurai,3.81,83,332334.48
+608,Ramachandran and Sons Restaurant,Chinese,Madurai,3.67,96,321879.0
+727,Sem and Sons Restaurant,North Indian,Madurai,3.72,85,309848.51
+730,"Bansal, Saran and Jhaveri Restaurant",Italian,Madurai,3.69,88,284769.38
+742,Mand-Wable Restaurant,Beverages,Madurai,3.57,106,353139.9
+884,Brar Group Restaurant,South Indian,Madurai,3.81,92,361229.35
+910,Varkey-Kaur Restaurant,Italian,Madurai,3.71,82,214837.52
+940,Sanghvi PLC Restaurant,Chinese,Madurai,3.56,88,276544.63
+952,"Ramakrishnan, Nagi and Barman Restaurant",Fast Food,Madurai,3.56,103,316018.61
+19,"Mutti, Nagi and Dugar Restaurant",Beverages,Deoghar,3.71,94,248781.35
+20,Mitter-Bansal Restaurant,Chinese,Deoghar,4.0,84,247649.94
+72,Natt Ltd Restaurant,Chinese,Deoghar,3.69,84,310069.3
+129,Dyal-Sharma Restaurant,Healthy Food,Deoghar,3.7,107,311577.99
+136,Saxena-Bhatt Restaurant,South Indian,Deoghar,3.75,81,313733.69
+273,Murty-Ramakrishnan Restaurant,Beverages,Deoghar,3.62,115,400668.97
+334,"Sandal, Kar and Sethi Restaurant",Chinese,Deoghar,3.42,96,312200.0
+375,Chhabra and Sons Restaurant,Fast Food,Deoghar,3.72,100,282951.81
+405,Gopal-Chopra Restaurant,Desserts,Deoghar,3.8,99,388224.25
+438,"Goyal, Sarna and Wali Restaurant",Desserts,Deoghar,3.68,97,331972.67
+483,Mittal Group Restaurant,South Indian,Deoghar,3.68,101,351085.18
+556,Seth Inc Restaurant,North Indian,Deoghar,3.91,98,346702.57
+563,Om-D’Alia Restaurant,Chinese,Deoghar,3.77,92,259987.12
+621,Rastogi Group Restaurant,Beverages,Deoghar,3.76,98,279362.25
+652,"Jayaraman, Contractor and Raval Restaurant",Italian,Deoghar,3.89,100,313194.74
+681,Mital-Chaudhari Restaurant,North Indian,Deoghar,3.68,88,287145.43
+688,"Bhardwaj, Lanka and Babu Restaurant",Healthy Food,Deoghar,3.79,75,231914.43
+710,Narang-Sinha Restaurant,Italian,Deoghar,3.56,92,302773.24
+808,Pradhan and Sons Restaurant,Fast Food,Deoghar,3.38,84,255183.59
+827,Wali Inc Restaurant,Healthy Food,Deoghar,3.77,99,352558.54
+929,"Bera, Kothari and Thaman Restaurant",Fast Food,Deoghar,3.78,94,244902.6
+942,"Gandhi, Lanka and Garg Restaurant",South Indian,Deoghar,3.75,106,301243.24
+976,"Jhaveri, Tripathi and Barman Restaurant",Beverages,Deoghar,3.78,90,263760.66
+46,Vig-Shenoy Restaurant,North Indian,Ujjain,3.7,97,342094.34
+99,Dutta-Sawhney Restaurant,Italian,Ujjain,3.66,101,408318.23
+194,Buch LLC Restaurant,North Indian,Ujjain,3.53,101,357330.74
+244,Sethi LLC Restaurant,Chinese,Ujjain,3.59,85,280002.1
+289,Majumdar-Sant Restaurant,Desserts,Ujjain,3.87,102,304918.84
+300,"Bhasin, Ahluwalia and Nagarajan Restaurant",Fast Food,Ujjain,3.84,99,342019.02
+349,Mani LLC Restaurant,Italian,Ujjain,3.8,91,282275.71
+357,Pillai-Taneja Restaurant,South Indian,Ujjain,3.73,85,206712.59
+378,"Vasa, Wason and Issac Restaurant",Italian,Ujjain,3.76,116,457435.32
+393,"Chad, Mani and Patla Restaurant",Italian,Ujjain,3.81,85,302073.52
+399,Joshi LLC Restaurant,North Indian,Ujjain,3.75,92,317201.67
+440,"De, Kannan and Dada Restaurant",Beverages,Ujjain,3.97,97,348796.81
+469,Shankar and Sons Restaurant,Fast Food,Ujjain,3.79,79,281710.64
+492,Prakash-Dass Restaurant,Fast Food,Ujjain,3.54,83,265739.68
+551,Kuruvilla Inc Restaurant,Beverages,Ujjain,3.73,100,345924.82
+585,Tata-Mani Restaurant,South Indian,Ujjain,3.73,93,290635.38
+611,Vyas-Kapadia Restaurant,South Indian,Ujjain,3.64,109,289493.87
+625,Basak Inc Restaurant,Beverages,Ujjain,3.75,98,343703.3
+630,Mahal PLC Restaurant,Desserts,Ujjain,3.85,110,353434.33
+758,"Ravi, Jayaraman and Kata Restaurant",Beverages,Ujjain,3.81,96,288139.03
+759,Dhillon PLC Restaurant,Italian,Ujjain,3.96,87,308926.99
+777,"Kant, Pandit and Deep Restaurant",Healthy Food,Ujjain,3.38,101,381579.12
+789,Mitter-Trivedi Restaurant,Chinese,Ujjain,3.86,88,220701.64
+815,"Seshadri, Srinivas and Rai Restaurant",Desserts,Ujjain,3.35,109,434603.69
+868,Palan-Iyengar Restaurant,Italian,Ujjain,3.66,102,389632.39
+909,"Sanghvi, Chahal and Comar Restaurant",Italian,Ujjain,3.71,86,266292.56
+911,Tank-Dey Restaurant,Beverages,Ujjain,3.63,99,327386.02
+913,Amble-Iyengar Restaurant,Desserts,Ujjain,3.52,93,246836.98
+985,Yogi-Kamdar Restaurant,Desserts,Ujjain,3.57,112,333949.26
+993,Barad-Roy Restaurant,South Indian,Ujjain,3.91,95,269529.65
+26,Pal-Barman Restaurant,Chinese,Gopalpur,3.61,92,309549.25
+50,Rajan Inc Restaurant,North Indian,Gopalpur,3.77,105,424663.0
+96,Sodhi-Kurian Restaurant,Chinese,Gopalpur,3.74,91,393157.48
+122,Kulkarni-Gole Restaurant,Desserts,Gopalpur,3.82,85,248547.4
+151,"Guha, Nagar and Butala Restaurant",Healthy Food,Gopalpur,3.35,102,353789.88
+201,"Comar, Prabhakar and Zachariah Restaurant",Chinese,Gopalpur,3.63,99,333555.73
+231,Divan-Chaudhuri Restaurant,Beverages,Gopalpur,3.83,94,289006.45
+254,"Badami, Sampath and Din Restaurant",Desserts,Gopalpur,3.98,95,338075.67
+361,"Parekh, Sibal and Kari Restaurant",Chinese,Gopalpur,3.76,102,303989.15
+408,Kumar-Pathak Restaurant,Chinese,Gopalpur,3.72,114,316063.82
+425,Dhar-Dhawan Restaurant,Desserts,Gopalpur,3.52,99,332588.46
+427,Apte-Datta Restaurant,Healthy Food,Gopalpur,3.87,106,322833.0
+462,"Mall, Borde and Raju Restaurant",North Indian,Gopalpur,3.88,87,298272.58
+486,"Naik, Balasubramanian and More Restaurant",Fast Food,Gopalpur,3.63,96,319876.15
+539,"Goswami, Bains and Nadkarni Restaurant",Desserts,Gopalpur,3.44,110,297175.85
+553,Kata LLC Restaurant,Healthy Food,Gopalpur,3.63,84,307737.29
+567,"Kale, Agate and Bansal Restaurant",Chinese,Gopalpur,3.64,80,236232.2
+584,Jaggi-Ahuja Restaurant,Healthy Food,Gopalpur,3.59,77,182140.56
+635,"Ganguly, Chaudhary and Kalla Restaurant",South Indian,Gopalpur,3.61,90,366762.8
+670,Memon-Mistry Restaurant,Beverages,Gopalpur,3.87,97,269669.59
+709,Ganguly-Lad Restaurant,South Indian,Gopalpur,4.06,102,257129.33
+772,Varghese LLC Restaurant,Chinese,Gopalpur,3.52,87,358618.82
+833,"Ravel, Nadkarni and Bhardwaj Restaurant",Healthy Food,Gopalpur,3.7,80,210910.04
+904,Chopra Ltd Restaurant,Italian,Gopalpur,3.73,82,305491.06
+6,Uppal LLC Restaurant,Italian,Anantapur,4.09,95,328017.08
+117,Bhardwaj Group Restaurant,Italian,Anantapur,3.75,93,286656.62
+118,Savant LLC Restaurant,Chinese,Anantapur,3.77,79,254215.55
+133,Dass-Chaudry Restaurant,Beverages,Anantapur,3.64,104,469086.44
+152,Acharya Inc Restaurant,Beverages,Anantapur,3.77,95,292059.51
+160,"Shukla, Rajan and Venkatesh Restaurant",Italian,Anantapur,3.62,104,331544.2
+182,"Baria, Mohanty and Narasimhan Restaurant",Fast Food,Anantapur,3.83,87,306904.34
+232,Brar PLC Restaurant,Beverages,Anantapur,3.54,109,312860.47
+303,Tiwari and Sons Restaurant,South Indian,Anantapur,4.17,83,230047.82
+355,Thaker and Sons Restaurant,Desserts,Anantapur,3.49,84,254919.3
+374,"Dayal, Venkataraman and Bali Restaurant",Fast Food,Anantapur,4.06,112,304669.87
+406,Gupta Ltd Restaurant,Healthy Food,Anantapur,3.25,87,285887.56
+426,"Bera, Dugar and Sama Restaurant",Fast Food,Anantapur,3.7,93,367025.46
+429,Walla PLC Restaurant,North Indian,Anantapur,3.62,84,200451.45
+532,"Baria, Dalal and Parikh Restaurant",North Indian,Anantapur,3.68,76,304570.61
+557,Dubey and Sons Restaurant,Healthy Food,Anantapur,3.18,107,318554.93
+560,Oza-Krishnamurthy Restaurant,North Indian,Anantapur,3.75,111,357278.3
+589,Kade PLC Restaurant,Fast Food,Anantapur,3.78,97,260617.31
+599,"Master, Zachariah and Kuruvilla Restaurant",Healthy Food,Anantapur,3.62,101,415517.1
+613,Soman-Agate Restaurant,Healthy Food,Anantapur,3.69,97,285041.06
+620,Dube-Bora Restaurant,Beverages,Anantapur,3.85,78,280240.68
+665,"Nori, Lanka and Ben Restaurant",South Indian,Anantapur,3.68,83,244112.53
+695,"Baria, Sahota and Sathe Restaurant",Beverages,Anantapur,3.89,87,313482.37
+701,Yogi LLC Restaurant,Italian,Anantapur,3.51,84,187746.79
+880,"Sharma, Rastogi and Mutti Restaurant",Healthy Food,Anantapur,3.51,105,287364.47
+931,Merchant-Saraf Restaurant,Fast Food,Anantapur,4.08,91,273535.19
+8,"Rajan, Konda and Ahuja Restaurant",Desserts,Berhampur,3.94,90,269135.5
+132,Bawa-Mammen Restaurant,North Indian,Berhampur,4.05,101,266862.43
+134,"Chandran, Gera and Pradhan Restaurant",South Indian,Berhampur,3.79,91,318373.61
+314,Halder-Srinivasan Restaurant,North Indian,Berhampur,3.79,74,235246.69
+356,Sani-Ratta Restaurant,Beverages,Berhampur,3.48,90,275457.59
+360,"Nair, Radhakrishnan and Swaminathan Restaurant",Chinese,Berhampur,3.71,104,379988.1
+368,Grewal-Raval Restaurant,Italian,Berhampur,3.86,90,240092.68
+419,"Dhawan, Brar and Bala Restaurant",North Indian,Berhampur,3.82,111,295952.01
+435,"Patla, Thakur and Thaker Restaurant",North Indian,Berhampur,3.83,111,343220.83
+458,Setty-Halder Restaurant,Healthy Food,Berhampur,3.85,96,325072.23
+505,Madan LLC Restaurant,Fast Food,Berhampur,3.59,77,306502.47
+509,Patla Group Restaurant,Desserts,Berhampur,3.63,98,336658.72
+572,Sandhu-Mukhopadhyay Restaurant,Desserts,Berhampur,3.69,107,304626.18
+597,Das-Salvi Restaurant,Chinese,Berhampur,3.63,102,296986.51
+641,Divan-Sama Restaurant,Chinese,Berhampur,3.83,91,276879.67
+698,"Pai, Mutti and Tiwari Restaurant",North Indian,Berhampur,3.89,97,255176.99
+706,Trivedi-Khurana Restaurant,Desserts,Berhampur,3.7,84,327096.59
+712,Sehgal-Nagar Restaurant,North Indian,Berhampur,3.55,115,253290.59
+754,Basak-Baria Restaurant,Healthy Food,Berhampur,3.59,112,352249.79
+859,Ratti Ltd Restaurant,Italian,Berhampur,3.69,93,238750.72
+960,Lata-Handa Restaurant,Fast Food,Berhampur,3.7,90,337745.78
+982,Gokhale Inc Restaurant,Italian,Berhampur,3.97,96,293960.69
+13,"Ram, Wable and Sankar Restaurant",Italian,Satna,3.97,83,289704.54
+37,Virk-Bal Restaurant,Fast Food,Satna,3.88,97,386770.98
+149,Venkatesh Group Restaurant,North Indian,Satna,3.57,102,304754.75
+219,"Krishna, Munshi and Varghese Restaurant",Chinese,Satna,3.81,89,286268.77
+229,"Wadhwa, Sidhu and Pandit Restaurant",Desserts,Satna,3.57,96,289914.15
+257,"Sabharwal, Bahri and Kale Restaurant",Beverages,Satna,3.69,97,356603.11
+269,Kumer Group Restaurant,Fast Food,Satna,3.5,80,268511.32
+305,"Kota, D’Alia and Gandhi Restaurant",Chinese,Satna,3.73,87,199427.25
+444,Kapadia LLC Restaurant,Italian,Satna,3.4,104,318680.97
+480,Bhatnagar-Kala Restaurant,North Indian,Satna,3.39,95,316645.86
+593,"Pandit, Parekh and Date Restaurant",South Indian,Satna,4.03,101,321332.6
+643,"Jha, Dasgupta and Subramaniam Restaurant",Beverages,Satna,3.9,88,264950.94
+668,"Thaman, Lad and Gaba Restaurant",Fast Food,Satna,3.74,96,357176.73
+792,Kadakia PLC Restaurant,Desserts,Satna,4.04,105,293447.26
+865,"Tata, Butala and Raju Restaurant",Chinese,Satna,3.72,91,304347.0
+885,Thakkar Ltd Restaurant,Beverages,Satna,3.66,74,264071.28
+901,"Bhargava, Uppal and Manne Restaurant",North Indian,Satna,3.7,98,335058.14
+953,Sandhu Inc Restaurant,Beverages,Satna,3.78,110,337043.56
+87,Mann-Sagar Restaurant,Beverages,Amritsar,3.92,100,347425.86
+141,Loyal PLC Restaurant,Healthy Food,Amritsar,3.86,104,213831.09
+148,Gour-Mani Restaurant,Healthy Food,Amritsar,3.88,93,346399.84
+165,"Barad, Agate and Wason Restaurant",Italian,Amritsar,3.69,87,275408.75
+218,Mohanty LLC Restaurant,South Indian,Amritsar,3.76,99,294368.58
+324,"Choudhury, Chauhan and Bedi Restaurant",Desserts,Amritsar,3.61,92,300658.64
+328,Doshi-Randhawa Restaurant,Desserts,Amritsar,4.03,102,364151.31
+544,"Doshi, Ganguly and Gour Restaurant",Italian,Amritsar,3.71,83,273151.61
+616,Krish-Sule Restaurant,North Indian,Amritsar,3.7,94,318020.4
+634,Bhalla PLC Restaurant,Chinese,Amritsar,3.53,111,390130.48
+693,Mitter PLC Restaurant,Italian,Amritsar,3.7,100,243830.56
+721,Venkatesh LLC Restaurant,Healthy Food,Amritsar,3.73,86,268382.61
+957,Dutta-Pall Restaurant,Beverages,Amritsar,3.9,96,335649.85
+970,"Lad, Kunda and Shankar Restaurant",Chinese,Amritsar,3.65,88,279797.78
+2,Chatterjee-Murthy Restaurant,Chinese,Rajpur Sonarpur,3.93,93,288665.74
+43,Sibal-Bose Restaurant,Healthy Food,Rajpur Sonarpur,3.75,114,360665.95
+112,Patil-Kala Restaurant,Italian,Rajpur Sonarpur,3.74,99,346688.75
+179,"Pal, Sabharwal and Bose Restaurant",Desserts,Rajpur Sonarpur,3.64,96,276066.04
+180,"Dara, Jani and Mitra Restaurant",Desserts,Rajpur Sonarpur,3.83,100,298643.42
+211,Patel Inc Restaurant,Desserts,Rajpur Sonarpur,3.6,90,350523.99
+333,Sampath LLC Restaurant,South Indian,Rajpur Sonarpur,3.22,107,278691.64
+451,"Pingle, Basu and Sule Restaurant",South Indian,Rajpur Sonarpur,3.88,96,344959.67
+470,Radhakrishnan-Sunder Restaurant,Beverages,Rajpur Sonarpur,3.81,112,332054.1
+477,Pau-Kohli Restaurant,Desserts,Rajpur Sonarpur,4.05,103,348169.19
+522,Pau LLC Restaurant,North Indian,Rajpur Sonarpur,3.65,93,252682.76
+528,Barman and Sons Restaurant,Italian,Rajpur Sonarpur,4.14,90,261270.01
+555,Choudhary Ltd Restaurant,North Indian,Rajpur Sonarpur,3.65,84,252961.68
+587,Sem Inc Restaurant,Fast Food,Rajpur Sonarpur,3.5,89,306154.53
+594,"Sachdeva, Apte and Saxena Restaurant",Desserts,Rajpur Sonarpur,3.66,109,297416.63
+685,"Tandon, Bal and Parsa Restaurant",Desserts,Rajpur Sonarpur,3.22,84,300079.56
+724,Bandi-Butala Restaurant,South Indian,Rajpur Sonarpur,3.91,104,326415.76
+743,Rajan Group Restaurant,Desserts,Rajpur Sonarpur,3.67,82,266662.72
+840,Puri Ltd Restaurant,Beverages,Rajpur Sonarpur,3.55,86,297408.93
+850,Dora-Bhasin Restaurant,Beverages,Rajpur Sonarpur,3.71,95,287211.6
+879,Bose-Varughese Restaurant,Fast Food,Rajpur Sonarpur,3.78,87,277038.91
+973,"Mukhopadhyay, Dutta and Doshi Restaurant",Fast Food,Rajpur Sonarpur,3.38,86,253314.81
+989,"Patla, Salvi and Gopal Restaurant",South Indian,Rajpur Sonarpur,3.67,96,300300.61
+1,"Sarraf, Minhas and Wali Restaurant",Desserts,Tenali,3.78,113,361792.03
+29,"Batta, Balakrishnan and Saraf Restaurant",Healthy Food,Tenali,3.44,86,289112.69
+192,"Rai, Varghese and Zachariah Restaurant",South Indian,Tenali,3.51,104,378441.05
+259,Krishna-Saxena Restaurant,Healthy Food,Tenali,3.84,106,293694.69
+321,"Hayer, Narang and Magar Restaurant",North Indian,Tenali,3.64,103,323857.73
+414,Prashad LLC Restaurant,South Indian,Tenali,3.78,72,211272.34
+491,Deol-Kapadia Restaurant,South Indian,Tenali,3.83,109,404449.18
+493,Madan Inc Restaurant,Chinese,Tenali,3.56,101,294550.44
+526,Narayan-Nazareth Restaurant,Fast Food,Tenali,3.72,87,271871.79
+529,Golla-Sangha Restaurant,Italian,Tenali,4.05,90,356509.12
+704,Mahal Ltd Restaurant,Beverages,Tenali,3.65,109,386766.15
+737,Soni-Prakash Restaurant,Healthy Food,Tenali,3.59,104,309385.82
+845,"Ghosh, Kapadia and Gour Restaurant",North Indian,Tenali,3.82,100,214156.02
+855,Vig and Sons Restaurant,Italian,Tenali,3.3,88,261597.05
+30,Chawla-Dara Restaurant,Fast Food,Asansol,3.72,102,365560.2
+71,Chaudhari and Sons Restaurant,Desserts,Asansol,3.73,107,372361.96
+167,Hari LLC Restaurant,Healthy Food,Asansol,4.0,103,361080.75
+239,Ratti-Merchant Restaurant,South Indian,Asansol,3.74,106,362933.99
+404,"Oommen, Master and Pandey Restaurant",Beverages,Asansol,3.67,103,326899.95
+495,Gill Group Restaurant,Italian,Asansol,3.95,96,265531.31
+513,"Narula, Bahri and Lal Restaurant",Chinese,Asansol,3.58,90,307029.56
+520,Shah-Pandya Restaurant,Fast Food,Asansol,3.58,109,412140.01
+590,"Nagar, Varty and Narain Restaurant",Beverages,Asansol,3.55,93,301567.68
+658,Mallick-Banik Restaurant,North Indian,Asansol,3.71,94,379377.36
+760,"Thakur, Patel and Sachdeva Restaurant",Beverages,Asansol,3.73,100,333590.63
+835,Khatri and Sons Restaurant,Chinese,Asansol,3.64,121,418631.33
+920,Chokshi and Sons Restaurant,Italian,Asansol,3.84,94,349331.93
+996,Chaudhary-Mannan Restaurant,Italian,Asansol,3.72,98,305064.53
+14,Sarin Ltd Restaurant,Chinese,Shahjahanpur,3.57,77,244558.87
+58,Agate-Kar Restaurant,Healthy Food,Shahjahanpur,3.94,87,299263.27
+66,Raj PLC Restaurant,North Indian,Shahjahanpur,3.8,81,250508.65
+75,"Malhotra, Vasa and Mukhopadhyay Restaurant",Beverages,Shahjahanpur,3.97,82,296332.23
+121,"Pingle, Rau and Bhandari Restaurant",Italian,Shahjahanpur,3.74,97,284820.1
+155,"Kumer, Chaudhuri and Mandal Restaurant",Italian,Shahjahanpur,3.34,95,299349.61
+168,"Tripathi, Aurora and Pillai Restaurant",Fast Food,Shahjahanpur,3.8,97,276373.39
+274,Pall-Vyas Restaurant,Fast Food,Shahjahanpur,3.54,76,259665.23
+280,"Joshi, Lata and Chaudry Restaurant",Chinese,Shahjahanpur,3.63,111,380664.31
+286,"Bhagat, Sawhney and Kapur Restaurant",North Indian,Shahjahanpur,3.75,89,223272.45
+291,Lala-Deep Restaurant,Beverages,Shahjahanpur,3.66,90,256444.71
+411,Dhar Group Restaurant,South Indian,Shahjahanpur,3.66,91,235573.36
+472,Kapur-Iyer Restaurant,Beverages,Shahjahanpur,3.51,99,278672.16
+506,Cherian Group Restaurant,Desserts,Shahjahanpur,3.6,90,301713.94
+631,Krishna LLC Restaurant,Desserts,Shahjahanpur,3.79,97,405767.05
+702,Sachdeva-Kashyap Restaurant,Desserts,Shahjahanpur,3.81,97,340151.19
+720,Sampath LLC Restaurant,North Indian,Shahjahanpur,3.71,79,194424.3
+780,"Naik, Luthra and Guha Restaurant",Fast Food,Shahjahanpur,3.62,89,289578.5
+797,"Anand, Gala and Keer Restaurant",South Indian,Shahjahanpur,3.78,94,316567.53
+870,"Sidhu, Sibal and Nath Restaurant",Beverages,Shahjahanpur,3.82,115,406254.19
+883,Shetty-Palla Restaurant,Chinese,Shahjahanpur,3.72,104,413289.88
+968,Sundaram Ltd Restaurant,Desserts,Shahjahanpur,3.23,87,306207.52
+94,Konda-Shenoy Restaurant,South Indian,Bhimavaram,3.5,84,264031.13
+107,Peri-Narain Restaurant,Italian,Bhimavaram,3.85,110,479163.06
+120,"Nazareth, Lad and Mangal Restaurant",Fast Food,Bhimavaram,3.78,105,281322.14
+143,"Ghose, Chakraborty and Joshi Restaurant",Chinese,Bhimavaram,3.65,102,365298.99
+145,Sodhi Group Restaurant,Italian,Bhimavaram,3.89,84,268444.56
+177,"Dash, Mammen and Vasa Restaurant",Italian,Bhimavaram,3.51,116,336116.9
+206,Handa-Hari Restaurant,Desserts,Bhimavaram,3.86,99,346970.73
+264,"Seshadri, Shenoy and Majumdar Restaurant",Fast Food,Bhimavaram,3.61,103,287043.63
+288,Khatri-Sawhney Restaurant,Italian,Bhimavaram,3.73,88,267174.49
+304,Thaman PLC Restaurant,Healthy Food,Bhimavaram,3.42,101,318337.53
+398,Bhalla LLC Restaurant,Beverages,Bhimavaram,3.76,113,309813.01
+453,"Menon, Rege and Madan Restaurant",Chinese,Bhimavaram,3.61,92,279351.09
+500,Batra and Sons Restaurant,Chinese,Bhimavaram,3.93,91,272296.31
+504,"Agarwal, Gulati and Balakrishnan Restaurant",South Indian,Bhimavaram,3.73,96,357366.61
+618,Maharaj-Das Restaurant,Beverages,Bhimavaram,3.66,95,284658.7
+664,"Kala, Dani and Lal Restaurant",South Indian,Bhimavaram,3.65,88,197426.23
+705,Bora-Gara Restaurant,North Indian,Bhimavaram,3.75,87,293158.1
+761,"Deep, Bhatti and Banik Restaurant",Chinese,Bhimavaram,3.69,99,317281.49
+779,"Krish, Dhillon and Prakash Restaurant",Beverages,Bhimavaram,3.64,105,300837.25
+826,"Gill, Jha and Datta Restaurant",Italian,Bhimavaram,3.83,85,309265.49
+839,"Gulati, Lall and Parsa Restaurant",Italian,Bhimavaram,3.86,88,305512.25
+853,"Bir, Lata and Chhabra Restaurant",North Indian,Bhimavaram,3.69,82,254390.5
+860,Pai-Hayer Restaurant,South Indian,Bhimavaram,3.98,109,333873.83
+946,Muni-Ramakrishnan Restaurant,Chinese,Bhimavaram,3.41,104,319279.25
+4,Sangha-Mohanty Restaurant,Healthy Food,Mirzapur,3.69,98,284739.92
+135,"Toor, Krishnan and Dara Restaurant",Italian,Mirzapur,3.8,96,378946.25
+164,Ranganathan-Bhatti Restaurant,Italian,Mirzapur,3.86,86,190601.89
+173,Chaudhuri Inc Restaurant,Healthy Food,Mirzapur,3.79,106,357338.38
+241,Kara and Sons Restaurant,North Indian,Mirzapur,3.74,89,268070.49
+310,"Pillai, Bhatia and Dada Restaurant",Italian,Mirzapur,3.67,85,319823.47
+325,Prakash-Dubey Restaurant,Beverages,Mirzapur,3.92,91,350484.33
+464,Kibe-Dora Restaurant,Italian,Mirzapur,3.63,94,294777.35
+487,Venkatesh Inc Restaurant,North Indian,Mirzapur,3.67,89,295742.6
+503,"Aurora, Konda and Deo Restaurant",North Indian,Mirzapur,3.78,104,392484.4
+578,Seshadri-Memon Restaurant,Fast Food,Mirzapur,3.73,110,457439.9
+582,"Bhandari, Karpe and Chaudhry Restaurant",Italian,Mirzapur,3.5,92,362381.09
+609,"Dugar, Sachar and Modi Restaurant",Desserts,Mirzapur,3.43,96,291933.19
+638,Cheema-Choudhary Restaurant,Fast Food,Mirzapur,3.92,103,361273.36
+645,Sharma-Sinha Restaurant,Beverages,Mirzapur,3.61,95,245761.64
+661,Tailor and Sons Restaurant,Desserts,Mirzapur,4.0,98,296890.51
+708,Karan Group Restaurant,North Indian,Mirzapur,3.65,108,368867.33
+782,"Pall, Choudhry and Saini Restaurant",Fast Food,Mirzapur,3.81,76,241525.83
+794,"Palan, Deshpande and Rana Restaurant",Healthy Food,Mirzapur,3.57,100,277899.55
+906,Merchant PLC Restaurant,Italian,Mirzapur,3.78,105,326016.43
+956,Kadakia and Sons Restaurant,South Indian,Mirzapur,3.93,106,306564.13
+966,Mittal-Bajaj Restaurant,Desserts,Mirzapur,3.74,69,312298.38
+972,Barad-Virk Restaurant,Beverages,Mirzapur,3.38,99,261544.77
+183,Joshi Ltd Restaurant,Beverages,Danapur,3.95,99,315756.67
+190,"Patel, Kar and Merchant Restaurant",North Indian,Danapur,3.55,85,280388.16
+481,"Lall, Edwin and Bhasin Restaurant",Fast Food,Danapur,3.88,72,212631.83
+490,Dhillon Group Restaurant,Beverages,Danapur,3.75,89,333708.76
+548,Badal-Taneja Restaurant,Desserts,Danapur,4.0,110,320024.72
+568,Bera-Hari Restaurant,Desserts,Danapur,3.62,99,310635.65
+573,Maharaj-Venkatesh Restaurant,Beverages,Danapur,3.47,94,282598.53
+591,Khosla-Wadhwa Restaurant,Desserts,Danapur,3.78,121,382188.28
+595,"Seth, Dora and Malhotra Restaurant",Beverages,Danapur,3.71,101,287943.79
+653,"Koshy, Khalsa and Dhaliwal Restaurant",Chinese,Danapur,3.84,79,219984.77
+667,Kara PLC Restaurant,Chinese,Danapur,4.13,90,335165.08
+707,Dass PLC Restaurant,Italian,Danapur,3.72,90,268679.19
+753,Kannan-Som Restaurant,Fast Food,Danapur,3.73,126,369377.52
+812,"Korpal, Tata and Chhabra Restaurant",Chinese,Danapur,3.74,109,410804.15
+891,Pandya-Parikh Restaurant,Healthy Food,Danapur,3.66,95,317949.12
+922,"Bir, Ghosh and Dasgupta Restaurant",Chinese,Danapur,3.8,85,334967.55
+923,"Krish, Modi and Minhas Restaurant",Italian,Danapur,3.78,96,367728.27
+47,Naik Ltd Restaurant,South Indian,Nashik,3.46,89,257389.94
+86,"Guha, Bhatt and Samra Restaurant",Desserts,Nashik,3.81,96,302775.89
+92,Pillay Inc Restaurant,Beverages,Nashik,3.7,95,313180.19
+98,Vaidya LLC Restaurant,North Indian,Nashik,3.73,108,429843.07
+123,"Seth, Gupta and Saxena Restaurant",Fast Food,Nashik,3.76,84,248836.58
+178,Gill-Modi Restaurant,Chinese,Nashik,3.76,101,356118.77
+242,Mistry-Johal Restaurant,Chinese,Nashik,3.85,109,319345.47
+309,"Gola, Varughese and Dewan Restaurant",North Indian,Nashik,3.38,92,314646.73
+327,Wason PLC Restaurant,Italian,Nashik,3.69,81,273941.9
+346,Ramaswamy-Dugar Restaurant,Healthy Food,Nashik,3.71,91,286913.0
+372,Thaker-Mutti Restaurant,North Indian,Nashik,3.7,92,286016.61
+402,"Chatterjee, Sant and Kaur Restaurant",South Indian,Nashik,3.64,90,298888.2
+412,Iyengar Group Restaurant,Chinese,Nashik,3.81,102,355187.38
+648,"Warrior, Sastry and Buch Restaurant",North Indian,Nashik,3.4,88,250277.83
+666,"Goda, Dada and Murty Restaurant",Fast Food,Nashik,3.88,97,265647.9
+673,Ray PLC Restaurant,Beverages,Nashik,3.93,96,289895.55
+679,Baria Inc Restaurant,South Indian,Nashik,3.79,99,322752.03
+714,Din-Barad Restaurant,Healthy Food,Nashik,3.85,94,315481.6
+722,Jain Group Restaurant,South Indian,Nashik,3.89,94,352944.49
+734,Narang-Gola Restaurant,North Indian,Nashik,3.79,109,314951.08
+749,Dugar-Chowdhury Restaurant,Italian,Nashik,3.78,104,410114.42
+757,Hegde Ltd Restaurant,South Indian,Nashik,3.53,91,251165.13
+781,Raj-Pradhan Restaurant,Chinese,Nashik,3.74,99,296690.37
+793,Apte Inc Restaurant,Desserts,Nashik,3.59,118,406385.49
+890,Bhandari-Khosla Restaurant,Italian,Nashik,3.65,89,316785.07
+964,"Mani, Kanda and Iyengar Restaurant",Chinese,Nashik,3.79,98,260171.5
+978,Gill Ltd Restaurant,Chinese,Nashik,3.78,99,298525.52
+33,"Bava, Mand and Talwar Restaurant",Italian,Jamnagar,3.75,96,357480.08
+188,Shankar LLC Restaurant,Healthy Food,Jamnagar,3.72,101,367264.83
+236,"Khatri, Raj and Nori Restaurant",North Indian,Jamnagar,3.59,97,269942.82
+251,Basak-Sarma Restaurant,Chinese,Jamnagar,4.07,105,332064.1
+276,"Dhar, Pandya and Viswanathan Restaurant",Beverages,Jamnagar,3.97,95,263289.52
+347,Kaur LLC Restaurant,South Indian,Jamnagar,3.93,90,271952.95
+354,Gulati Inc Restaurant,South Indian,Jamnagar,3.96,90,292399.78
+423,Chadha-Sibal Restaurant,Beverages,Jamnagar,3.68,96,380789.22
+463,Bala-Konda Restaurant,Beverages,Jamnagar,3.78,95,258998.73
+499,Sarna LLC Restaurant,Desserts,Jamnagar,3.76,107,361710.02
+518,Batta LLC Restaurant,Desserts,Jamnagar,3.83,86,244143.29
+605,"Balan, Kunda and Khare Restaurant",North Indian,Jamnagar,3.61,94,275374.14
+614,Gour-Padmanabhan Restaurant,Healthy Food,Jamnagar,3.81,96,305274.18
+682,Dass and Sons Restaurant,South Indian,Jamnagar,3.76,78,221961.25
+864,"Kanda, Jain and Dada Restaurant",Beverages,Jamnagar,3.58,91,348662.12
+937,Bora PLC Restaurant,South Indian,Jamnagar,3.4,91,316955.6
+943,"D’Alia, Chowdhury and Setty Restaurant",Italian,Jamnagar,3.67,88,291527.32
+958,Muni-Garde Restaurant,Fast Food,Jamnagar,3.45,81,257766.6
+199,Behl PLC Restaurant,Beverages,Bhusawal,3.78,90,325693.21
+214,Kakar-Purohit Restaurant,South Indian,Bhusawal,3.58,87,325277.76
+240,"Mohan, Puri and Behl Restaurant",Chinese,Bhusawal,3.81,105,297525.12
+250,Kata PLC Restaurant,Beverages,Bhusawal,3.61,99,281507.99
+271,"Bhargava, Kapadia and Sem Restaurant",Italian,Bhusawal,3.69,97,293959.2
+294,Bali-Choudhary Restaurant,Healthy Food,Bhusawal,3.61,88,248526.33
+299,Baral Group Restaurant,Italian,Bhusawal,3.62,78,228414.71
+430,"Padmanabhan, Pradhan and Narain Restaurant",Chinese,Bhusawal,3.82,106,312679.42
+497,"Memon, Pingle and Taneja Restaurant",Desserts,Bhusawal,3.78,112,427778.87
+543,Parmar Group Restaurant,Desserts,Bhusawal,3.79,106,367179.04
+564,Kashyap-Sibal Restaurant,North Indian,Bhusawal,3.64,111,327723.52
+588,"Bhasin, Kota and Kaul Restaurant",Beverages,Bhusawal,3.41,91,255726.9
+810,Mallick-Bail Restaurant,Healthy Food,Bhusawal,3.72,75,265994.93
+847,Arora Ltd Restaurant,South Indian,Bhusawal,3.69,93,326569.38
+856,Khalsa LLC Restaurant,South Indian,Bhusawal,3.85,89,352331.67
+887,Buch Ltd Restaurant,Italian,Bhusawal,3.52,102,279276.87
+895,Ahluwalia LLC Restaurant,Beverages,Bhusawal,3.64,85,230945.51
+963,Sharma-Yogi Restaurant,Chinese,Bhusawal,3.79,95,262327.13
+27,Sule-Agate Restaurant,Chinese,Kharagpur,3.61,96,205163.02
+126,"Sarna, Raman and Sarraf Restaurant",Beverages,Kharagpur,3.77,91,276539.45
+208,"Bajaj, Dugar and Panchal Restaurant",Desserts,Kharagpur,3.53,98,260521.49
+212,Deshpande-Nath Restaurant,Healthy Food,Kharagpur,3.69,101,297960.57
+225,Barad LLC Restaurant,Desserts,Kharagpur,3.47,107,300120.44
+245,Viswanathan-Dhawan Restaurant,Desserts,Kharagpur,3.77,103,318736.42
+252,Setty Inc Restaurant,Healthy Food,Kharagpur,3.67,87,198426.13
+266,"Sami, Vora and Krish Restaurant",Healthy Food,Kharagpur,3.83,100,343355.69
+275,Pradhan Inc Restaurant,Desserts,Kharagpur,3.53,99,316858.14
+342,Ramakrishnan-Dash Restaurant,Fast Food,Kharagpur,3.79,87,285091.03
+389,Dugal Group Restaurant,Fast Food,Kharagpur,3.22,92,283852.24
+418,Nayak-Sood Restaurant,North Indian,Kharagpur,3.86,85,263222.79
+465,Sarraf-Bora Restaurant,North Indian,Kharagpur,3.87,84,268603.45
+576,Yogi Inc Restaurant,Italian,Kharagpur,3.7,90,316298.34
+603,"Vora, Joshi and Chaudhry Restaurant",Beverages,Kharagpur,3.91,85,316927.67
+644,Raju-Natarajan Restaurant,Italian,Kharagpur,3.78,90,263717.01
+671,Bora-Gade Restaurant,Healthy Food,Kharagpur,3.73,93,332756.99
+689,Sami-Buch Restaurant,Fast Food,Kharagpur,3.41,89,255025.12
+696,"Kata, Shanker and Vig Restaurant",Italian,Kharagpur,3.75,99,364134.54
+716,Nori LLC Restaurant,North Indian,Kharagpur,3.92,103,382962.19
+725,Bhatt-Doctor Restaurant,Desserts,Kharagpur,3.65,94,300117.99
+768,Bir Group Restaurant,Italian,Kharagpur,3.87,98,277993.38
+774,Keer-Shukla Restaurant,Healthy Food,Kharagpur,3.59,89,262279.58
+897,Grover-Oommen Restaurant,Chinese,Kharagpur,3.78,103,268828.71
+917,"Maharaj, Kannan and Kibe Restaurant",Italian,Kharagpur,3.44,110,356378.56
+947,"Murty, Soman and Chaudhuri Restaurant",Beverages,Kharagpur,3.72,87,295947.99
+949,"Bhalla, Ramachandran and Bhatt Restaurant",Healthy Food,Kharagpur,3.84,103,361436.51
+140,Shanker Ltd Restaurant,Healthy Food,Dehri,3.85,91,284246.81
+203,Balasubramanian Ltd Restaurant,Italian,Dehri,3.73,97,371066.64
+295,"Pai, Johal and Dugar Restaurant",South Indian,Dehri,3.55,116,288675.4
+313,Madan-Bhagat Restaurant,North Indian,Dehri,3.38,102,335591.65
+433,Radhakrishnan PLC Restaurant,North Indian,Dehri,3.72,93,297257.74
+457,Mand-Taneja Restaurant,South Indian,Dehri,3.56,86,269215.32
+484,Loyal LLC Restaurant,Fast Food,Dehri,3.39,100,353433.29
+533,Pradhan-Murty Restaurant,Beverages,Dehri,3.88,99,313982.57
+562,Biswas Inc Restaurant,South Indian,Dehri,3.96,110,313619.89
+598,Parmar LLC Restaurant,Italian,Dehri,3.3,84,267346.42
+694,Gala-Chatterjee Restaurant,Chinese,Dehri,3.62,99,300102.52
+806,"Bobal, Mammen and Pau Restaurant",Beverages,Dehri,3.7,95,325543.79
+816,Pingle and Sons Restaurant,Fast Food,Dehri,3.91,82,254689.71
+832,Prashad Group Restaurant,Chinese,Dehri,3.88,105,299125.59
+896,"Hari, Dugar and Narayanan Restaurant",Chinese,Dehri,3.79,109,331490.96
+954,"Mittal, Pradhan and Anne Restaurant",North Indian,Dehri,3.79,94,469268.14
+969,Kakar-Dutta Restaurant,Italian,Dehri,3.67,101,371232.31
+22,Nadkarni Inc Restaurant,Healthy Food,Raipur,3.86,98,352574.13
+35,Balasubramanian and Sons Restaurant,South Indian,Raipur,3.52,76,259028.11
+73,Minhas Ltd Restaurant,North Indian,Raipur,3.97,95,283794.27
+74,Rama Inc Restaurant,Healthy Food,Raipur,3.39,118,347558.34
+282,Balasubramanian-Bhagat Restaurant,Healthy Food,Raipur,3.88,91,288935.67
+316,Borah Group Restaurant,Healthy Food,Raipur,3.32,100,292870.35
+376,Venkataraman-Chandra Restaurant,Beverages,Raipur,3.68,99,292348.12
+456,Wadhwa-Subramaniam Restaurant,Fast Food,Raipur,3.53,94,307539.64
+751,Gola-Sarna Restaurant,Desserts,Raipur,3.73,104,263910.91
+763,Pradhan LLC Restaurant,Italian,Raipur,3.66,100,270501.8
+829,"Nath, Madan and Ahuja Restaurant",Italian,Raipur,3.74,88,334141.62
+842,"Sandal, Cherian and Shukla Restaurant",Healthy Food,Raipur,3.8,87,239752.48
+38,Panchal-Bhatnagar Restaurant,North Indian,Mau,3.71,83,279189.85
+263,Kari-Wable Restaurant,North Indian,Mau,3.72,99,324717.08
+296,Memon-Gara Restaurant,Beverages,Mau,3.88,76,186644.06
+359,Gandhi-Mangat Restaurant,Italian,Mau,3.71,92,273391.17
+390,Patel Inc Restaurant,Chinese,Mau,3.55,92,290543.07
+501,"Sura, Pandey and Oza Restaurant",Healthy Food,Mau,3.47,82,264237.28
+550,Sharma LLC Restaurant,North Indian,Mau,3.74,90,267851.33
+627,Sinha-Agrawal Restaurant,Healthy Food,Mau,3.75,102,314844.86
+733,Kibe-Dora Restaurant,Beverages,Mau,3.67,89,239007.59
+805,Saraf-Mukherjee Restaurant,Beverages,Mau,3.52,100,253158.5
+824,Shroff PLC Restaurant,South Indian,Mau,3.81,100,406180.36
+831,Savant Ltd Restaurant,Chinese,Mau,3.7,97,321869.6
+851,Sidhu PLC Restaurant,Italian,Mau,3.92,90,340313.53
+877,Amble-Viswanathan Restaurant,Fast Food,Mau,3.86,90,268055.4
+914,"Tak, Bumb and Kumer Restaurant",Desserts,Mau,3.6,95,336669.59
+930,Banik-Vora Restaurant,Fast Food,Mau,3.54,92,277583.96
+962,Singhal Inc Restaurant,North Indian,Mau,3.88,99,352957.65
+991,"Kapoor, Chowdhury and Ramaswamy Restaurant",Fast Food,Mau,3.58,98,330683.33
+40,"Comar, Thakur and Chaudry Restaurant",Fast Food,Raebareli,3.33,94,334352.64
+55,"Balakrishnan, Kumer and Bedi Restaurant",Italian,Raebareli,3.55,75,257552.85
+79,"Tata, Ahluwalia and Bali Restaurant",Desserts,Raebareli,3.83,103,358095.93
+127,"Bawa, Wadhwa and Kapur Restaurant",Fast Food,Raebareli,3.65,94,327886.47
+161,"Munshi, Dhawan and Bansal Restaurant",Desserts,Raebareli,3.89,91,336615.2
+185,"Patla, Wason and Andra Restaurant",Beverages,Raebareli,3.51,89,320101.84
+213,"Cherian, Rai and Ramesh Restaurant",Chinese,Raebareli,3.7,73,255110.53
+224,"Aggarwal, Padmanabhan and Mahal Restaurant",Desserts,Raebareli,3.73,92,292067.88
+298,"Grewal, Varkey and Ramaswamy Restaurant",Beverages,Raebareli,3.58,86,256856.09
+322,Mitter-Chakrabarti Restaurant,Beverages,Raebareli,3.54,90,279889.79
+471,Sarkar LLC Restaurant,Beverages,Raebareli,3.6,103,359800.0
+473,"Toor, Chauhan and Morar Restaurant",Healthy Food,Raebareli,3.67,95,296946.58
+476,Konda-Yadav Restaurant,Desserts,Raebareli,3.69,113,402418.7
+580,"Bail, Mandal and Balay Restaurant",Desserts,Raebareli,3.52,94,301492.47
+738,Gola-Tandon Restaurant,North Indian,Raebareli,3.45,99,326501.79
+783,Shere-Roy Restaurant,Fast Food,Raebareli,3.7,100,252511.62
+790,Gala-Basak Restaurant,North Indian,Raebareli,3.72,103,341060.67
+841,De-Chandran Restaurant,Healthy Food,Raebareli,3.83,105,343373.09
+934,Mangat-Kulkarni Restaurant,Healthy Food,Raebareli,3.86,92,328825.7
+948,"Mukhopadhyay, Menon and Bhargava Restaurant",North Indian,Raebareli,3.9,105,335854.45
+106,"Kibe, Dyal and Saraf Restaurant",North Indian,Delhi,3.54,92,293390.77
+159,Mohanty-Sarna Restaurant,Healthy Food,Delhi,3.93,98,313924.16
+331,"Krishnan, Taneja and Dave Restaurant",Healthy Food,Delhi,3.65,88,291347.44
+345,"Andra, Singhal and Acharya Restaurant",Desserts,Delhi,3.76,93,264570.51
+381,Handa-Babu Restaurant,Healthy Food,Delhi,3.84,74,247992.39
+385,Kuruvilla Ltd Restaurant,Fast Food,Delhi,3.72,86,284059.57
+420,Naik-Chaudry Restaurant,Fast Food,Delhi,3.34,92,276916.08
+445,"Edwin, Hayre and Bala Restaurant",Chinese,Delhi,3.44,82,285949.3
+524,Tandon-Dugal Restaurant,Italian,Delhi,3.91,96,284941.04
+530,"Shankar, Doshi and Dugar Restaurant",Italian,Delhi,3.45,101,353574.6
+636,Jha Group Restaurant,South Indian,Delhi,3.49,95,351100.28
+651,Mukhopadhyay PLC Restaurant,Chinese,Delhi,3.66,88,292479.81
+744,"Mistry, Khanna and Zachariah Restaurant",Healthy Food,Delhi,3.68,108,358970.85
+803,"Srinivasan, Dewan and Patla Restaurant",South Indian,Delhi,3.57,73,310341.35
+828,"Bajaj, Sekhon and Ray Restaurant",Beverages,Delhi,3.77,104,320265.8
+866,"Sachdev, Jayaraman and Vohra Restaurant",Beverages,Delhi,3.53,92,271786.74
+987,"Rana, Bhagat and Raju Restaurant",Chinese,Delhi,3.63,100,297710.68
+18,"Khalsa, Sen and Borra Restaurant",Italian,Orai,3.47,98,364664.57
+32,Bassi Inc Restaurant,Healthy Food,Orai,4.0,103,320873.18
+105,"Raghavan, Rattan and Raman Restaurant",Fast Food,Orai,3.57,102,278169.73
+209,Nath-Misra Restaurant,North Indian,Orai,3.51,93,282607.01
+247,Misra-Singhal Restaurant,Healthy Food,Orai,3.69,109,418191.55
+523,Tata-Balan Restaurant,Healthy Food,Orai,3.74,89,288715.11
+602,Varkey-Pandit Restaurant,Desserts,Orai,3.72,115,325498.97
+642,Wable Ltd Restaurant,Chinese,Orai,3.9,101,390747.24
+756,Loke-Varma Restaurant,Desserts,Orai,3.57,100,241053.54
+787,Solanki-Dasgupta Restaurant,South Indian,Orai,3.56,89,308193.28
+984,Jain Group Restaurant,North Indian,Orai,3.55,108,286643.37
+988,"Brar, Subramanian and Butala Restaurant",Desserts,Orai,3.7,110,270073.77
+56,"Bansal, Tiwari and Maharaj Restaurant",Desserts,Guna,3.82,99,320807.9
+89,Cheema-Kala Restaurant,Italian,Guna,3.53,84,308502.46
+95,Jhaveri LLC Restaurant,Chinese,Guna,3.5,93,358883.56
+102,"Kala, Minhas and Chowdhury Restaurant",Italian,Guna,3.61,77,190839.43
+128,"Badal, Sanghvi and Chakrabarti Restaurant",Healthy Food,Guna,3.31,84,258324.85
+171,Mani-Bhatnagar Restaurant,Chinese,Guna,3.53,102,344971.12
+204,Roy LLC Restaurant,South Indian,Guna,3.57,85,277424.28
+246,"Sampath, Thaman and Yadav Restaurant",Fast Food,Guna,3.59,89,328728.91
+383,Chadha Group Restaurant,South Indian,Guna,3.84,91,290815.2
+396,Kuruvilla-Barad Restaurant,Italian,Guna,3.91,117,318337.76
+397,"Parmar, Mangat and Koshy Restaurant",South Indian,Guna,3.79,103,320252.76
+439,Choudhry-Radhakrishnan Restaurant,South Indian,Guna,4.05,93,276894.99
+545,"Naidu, Sahni and Bhatt Restaurant",Desserts,Guna,3.57,64,226441.16
+561,Sandhu-Nazareth Restaurant,Chinese,Guna,3.57,105,302943.12
+647,Gopal Ltd Restaurant,North Indian,Guna,3.74,98,297848.9
+672,"Sarna, Grover and Lala Restaurant",South Indian,Guna,3.64,108,294796.2
+686,Nayar-Bala Restaurant,North Indian,Guna,3.73,108,411675.88
+755,"Balay, Nagar and Hora Restaurant",Italian,Guna,3.56,112,358107.12
+809,"Sethi, Pingle and Brahmbhatt Restaurant",Beverages,Guna,3.61,97,281357.13
+813,Agrawal Group Restaurant,Italian,Guna,3.83,92,323605.43
+825,"Ramakrishnan, Munshi and Yogi Restaurant",Fast Food,Guna,3.59,110,369591.66
+872,Bandi Group Restaurant,Desserts,Guna,3.61,96,328011.8
